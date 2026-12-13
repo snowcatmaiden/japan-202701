@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="2027日本行程" />
+  <title>2027 東京・橫濱 5日4夜互動行程手冊（蛋奶素專屬版）</title>
+  <meta name="description" content="2027年1月8日至1月12日 東京・橫濱5日4夜互動行程、即時天氣、一鍵導航、蛋奶素餐廳及出發前Checklist" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="images/app-icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="images/app-icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-top">
+        <div>
+          <div class="badge-row">
+            <span class="pill pill-date" id="hero-dates">2027年1月8日 – 1月12日</span>
+            <span class="pill pill-veg">🥚🥛 蛋奶素 Ovo-Lacto 專屬設計</span>
+          </div>
+          <h1 id="hero-title">2027 東京・橫濱 5日4夜之旅</h1>
+          <p class="hero-sub" id="hero-sub"></p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-print btn-mobile-app" href="mobile.html">📱 隨身手機專用版 (App介面)</a>
+          <button type="button" class="btn-print btn-veg-card" id="btn-open-veg-card">🥚 素食日文溝通卡</button>
+          <a class="btn-print" href="20270108_日本東京橫濱行程手冊_離線版.pdf" target="_blank">📄 下載離線 PDF 手冊</a>
+          <button type="button" class="btn-print" id="btn-trigger-print">🖨️ 列印全冊</button>
+        </div>
+      </div>
+      <div class="holiday-banner" id="holiday-banner"></div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="行程分頁導覽">
+    <div class="nav-scroll" id="nav-tabs"></div>
+  </nav>
+
+  <main class="container">
+    <div id="interactive-app"></div>
+    <div id="print-handbook" class="print-only-container"></div>
+  </main>
+
+  <!-- Mobile Bottom Quick Navigation (auto-shown on phone screens <= 768px) -->
+  <nav class="idx-mobile-bottom-nav" id="idx-mobile-nav" aria-label="手機底部快速導覽">
+    <button type="button" class="idx-mnav-btn active" data-idx-tab="home">
+      <span>🏠</span><small>總覽</small>
+    </button>
+    <button type="button" class="idx-mnav-btn" data-idx-tab="day-1">
+      <span>🗓️</span><small>每日行程</small>
+    </button>
+    <button type="button" class="idx-mnav-btn" id="idx-mnav-veg">
+      <span>🗣️</span><small>素食日文卡</small>
+    </button>
+    <button type="button" class="idx-mnav-btn" data-idx-tab="checklist">
+      <span>✅</span><small>清單</small>
+    </button>
+    <a class="idx-mnav-btn idx-mnav-link" href="mobile.html">
+      <span>📱</span><small>極簡App版</small>
+    </a>
+  </nav>
+
+  <!-- Full-screen Japanese Point-and-Speak Modal -->
+  <div class="idx-modal-backdrop hidden" id="idx-zoom-modal" role="dialog" aria-modal="true">
+    <div class="idx-modal-box">
+      <div class="idx-modal-head">
+        <span class="idx-modal-tag" id="idx-modal-tag">🗣️ 請指畀店員睇（指差しカード）</span>
+        <button type="button" class="idx-modal-close" id="idx-modal-close">✕ 關閉</button>
+      </div>
+      <div id="idx-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

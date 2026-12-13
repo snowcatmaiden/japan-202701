@@ -1,0 +1,917 @@
+// 2027年1月8日–1月12日 東京・橫濱 5日4夜互動行程資料庫（蛋奶素專屬版）
+window.TRIP_DATA = {
+  meta: {
+    title: "2027 東京・橫濱 5日4夜之旅",
+    subtitle: "ReGLOSS 溫泉 × Hololive K-Arena 2Days × 秋葉原買煲 × 下町爵士樂（蛋奶素專屬版）",
+    dateRange: "2027年1月8日（五）– 1月12日（二）",
+    holidayAlert: "⚠️ 1月9日（六）至 1月11日（一）為日本三連休，1月11日係公眾假期「成人の日（成人之日）」！神社寺院、中華街及淺草龜十人流極多，請預留排隊緩衝。"
+  },
+
+  weatherTargets: [
+    { day: 1, date: "2027-01-08", label: "1/8 (五)", area: "東京・池袋/豐島園", city: "tokyo", avgMin: 2, avgMax: 10 },
+    { day: 2, date: "2027-01-09", label: "1/9 (六)", area: "原宿 ➔ 橫濱港未來", city: "yokohama", avgMin: 3, avgMax: 10 },
+    { day: 3, date: "2027-01-10", label: "1/10 (日)", area: "橫濱中華街/K-Arena", city: "yokohama", avgMin: 3, avgMax: 10 },
+    { day: 4, date: "2027-01-11", label: "1/11 (一・紅日)", area: "秋葉原/淺草/新宿", city: "tokyo", avgMin: 2, avgMax: 10 },
+    { day: 5, date: "2027-01-12", label: "1/12 (二)", area: "東京站/秋葉原 ➔ 成田", city: "tokyo", avgMin: 2, avgMax: 10 }
+  ],
+
+  budgetSummary: {
+    riceCookerCashTotal: "¥150,000 – ¥168,000",
+    riceCookerCardTotal: "¥42,000 – ¥52,000",
+    note: "日本大城市 85% 以上地方收信用卡及交通 IC 卡（Suica / PASMO），但你行程中有幾個『純現金老字號／劇場／現金特價店』，建議分開信封袋好以下必備現金：",
+    cashBreakdown: [
+      { item: "淺草「龜十」銅鑼燒（手信＋自食 6–10 個）", amount: "¥3,000 – ¥4,500", rule: "💴 只收現金（Cash Only）" },
+      { item: "淺草 Rockza 當日入場門票", amount: "¥6,000", rule: "💴 現場窗口買飛（建議現金）" },
+      { item: "橫濱 OK 超市買兩晚宵夜＋推車按金", amount: "¥3,500 + ¥100硬幣", rule: "💴 現金享食品約 97 折（碌卡無折）" },
+      { item: "四大神社寺院（明治神宮/媽祖廟線香/德大寺/淺草寺）", amount: "¥3,500 – ¥5,000", rule: "💴 只收現金（多備 ¥100 / ¥500 硬幣）" },
+      { item: "新宿 Pit Inn 門票差額／追加飲品＋中華街小店", amount: "¥5,000 – ¥7,000", rule: "💴 現金最穩陣（部分支援卡）" },
+      { item: "黑貓宅急便 14 號大紙箱＋封箱膠紙", amount: "¥500 – ¥700", rule: "💴 現金／交通 IC 卡" },
+      { item: "交通 IC 卡（Suica/PASMO）增值及應急備用金", amount: "¥18,000 – ¥22,000", rule: "💴 實體卡機只收現金（Apple Pay 可碌卡）" },
+      { item: "【最大變數】Wink Digital 象印 NX-AB10 電飯煲", amount: "¥102,000 – ¥113,000", rule: "⚡ Kakaku 最低價只收現金不免稅；WiNK PREMIUM 免稅櫃檯可碌卡（現場格價決定！）" }
+    ]
+  },
+
+  transitGuide: {
+    headline: "🚆 日本交通唔好淨係靠 Google Maps！「三層互補法」零迷路",
+    tips: [
+      {
+        title: "1️⃣ 地面行路搵舖頭：用本網【📍 一鍵導航 (Google Maps)】",
+        desc: "出咗地鐵站出口之後，Google Maps 嘅步行 GPS 最準。每個景點同後備餐廳都整好咗【一鍵導航】掣，一撳直開 Google Maps App 帶路。"
+      },
+      {
+        title: "2️⃣ 搭火車／地鐵轉車＆睇延誤：配埋【🚆 Yahoo!乗換案内】",
+        desc: "Google Maps 喺東京大站（新宿、東京、池袋）有時會叫你 2 分鐘跑過半個站轉車，或者人身事故延誤更新慢半拍。本網每程車都加咗【Yahoo!乗換即時班次】掣（免裝日本區 App 直開網頁），會話埋你知『上第幾卡車廂最近扶手電梯／轉乘月台』同即時延誤！"
+      },
+      {
+        title: "3️⃣ 大站地底防 GPS 飄移：跟實本網【月台＆出口文字攻略】",
+        desc: "喺池袋、東京一番街、新宿三丁目地底，手機 GPS 必飄！唔使睇藍點轉圈，直接跟實卡片寫明嘅『幾號月台、往邊個方向、邊個出口（如：淺草站 1號雷門出口、新宿三丁目 C5出口）』行就百發百中。"
+      },
+      {
+        title: "4️⃣ 拍卡貼士：一張 Suica / PASMO 走天涯 ＋ 特急券另買",
+        desc: "所有 JR、東京 Metro、都營地鐵、西武線、東急東橫線、みなとみらい線全部直接拍 Suica / PASMO（iPhone Apple Wallet 可直接加卡碌卡增值）。唯獨【機場巴士】、【京成 Skyliner 對號座】及【JR N'EX】需要買指定席車飛。"
+      }
+    ]
+  },
+
+  checklist: [
+    { id: "c1", cat: "📅 出發前預約＆留貨", text: "【已確認】1/8 19:30 池袋 Hotel Metropolitan 2F「花むさし」Vegan 天婦羅會席", defaultChecked: true },
+    { id: "c2", cat: "📅 出發前預約＆留貨", text: "出發前 2–3 日（約 1/8）上 winkdigital.com 或致電 03-5298-3537 預約留定「象印 NX-AB10」店頭受取（保留3日）", defaultChecked: false },
+    { id: "c3", cat: "📅 出發前預約＆留貨", text: "預訂 1/11（一・紅日）18:00 新宿三丁目「AIN SOPH. Journey 新宿店」晚市座位", defaultChecked: false },
+    { id: "c4", cat: "📅 出發前預約＆留貨", text: "上「新宿 Pit Inn」官網預約 1/11 夜の部門票（拎整理番號，19:00 按號入場揀靚位）", defaultChecked: false },
+    { id: "c5", cat: "📅 出發前預約＆留貨", text: "出發前幾日留意官方 X (@hololive_shop) 確認 1/12 東京站 Hololive Shop 需唔需要預約 LivePocket 整理券", defaultChecked: false },
+    { id: "c6", cat: "📅 出發前預約＆留貨", text: "填妥 Visit Japan Web 入境＆海關申報 QR Code（截圖存手機相簿防機場無網）", defaultChecked: false },
+    { id: "c7", cat: "📅 出發前預約＆留貨", text: "確認 K-Arena 橫濱兩日電子門票 App 已登入並完成席位顯示測試", defaultChecked: false },
+    { id: "c8", cat: "🎒 必帶裝備＆衣物", text: "【極重要】自備室內運動波鞋 ＋ 運動衫褲（Hilton Yokohama 5F Gym 完全無得租借！）", defaultChecked: false },
+    { id: "c9", cat: "🎒 必帶裝備＆衣物", text: "自備泳衣（若想玩豐島園 庭の湯 室外混浴 Bade Zone 及戶外芬蘭桑拿；純浸日式裸湯則唔使）", defaultChecked: false },
+    { id: "c10", cat: "🎒 必帶裝備＆衣物", text: "摺疊環保袋 ＋ ¥100 硬幣（橫濱 OK 超市買宵夜膠袋收費、手推車需入硬幣）", defaultChecked: false },
+    { id: "c11", cat: "🎒 必帶裝備＆衣物", text: "外置充電器（尿袋）＋ 充電線（睇兩日 Live、導航、電子飛極耗電）", defaultChecked: false },
+    { id: "c12", cat: "🎒 必帶裝備＆衣物", text: "護照（⚠️ Day 1 成田入境切記行「有貼上陸許可貼紙」通道，唔好行無印自動閘機，否則免唔到稅）", defaultChecked: false },
+    { id: "c13", cat: "💴 現金・卡・離線準備", text: "兌換足額日圓現金（飯煲碌卡方案帶約 ¥45,000–50,000；飯煲現金方案帶約 ¥155,000–168,000）", defaultChecked: false },
+    { id: "c14", cat: "💴 現金・卡・離線準備", text: "手機加好 Suica / PASMO 交通卡，並將本網站加入手機主畫面書籤 ＋ 下載離線 PDF 手冊", defaultChecked: false },
+    { id: "c15", cat: "📦 在日回程打包任務", text: "1/11 買完飯煲後，順路去「ヤマト運輸 秋葉原駅前営業所」買「クロネコボックス 14（140サイズ，¥330）」＋封箱膠紙", defaultChecked: false },
+    { id: "c16", cat: "📦 在日回程打包任務", text: "1/11 晚將 NX-AB10 原箱置中放進 140 箱，四圍塞滿約 10kg 衣物毛巾做緩衝封箱（湊夠 ~21kg 用盡 23kg 寄艙額；銅鑼燒手提上機）", defaultChecked: false }
+  ],
+
+  days: [
+    {
+      day: 1,
+      date: "2027年1月8日（五）",
+      shortDate: "1/8 (五)",
+      title: "成田落機 ➔ 池袋 ➔ 豐島園 ReGLOSS 溫泉 ➔ 花むさし Vegan 天婦羅",
+      hotel: "DEL style 池袋東口 by Daiwa Roynet Hotel",
+      heroImg: "images/onsen.jpg",
+      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（巴士/庭の湯週邊/西武線備用；花むさし可碌卡）",
+      highlights: [
+        "13:10 成田落機（行貼紙通道）搭 14:20–14:45 巴士直達池袋",
+        "豐島園 庭の湯 × ReGLOSS Collab（買手巾套票＋週邊＋飲品特典）",
+        "19:30 Hotel Metropolitan 2F「花むさし」Vegan 野菜天婦羅會席"
+      ],
+      alert: "🚨 巴士班次生死線：14:20(T2)/14:25(T1) Limousine Bus 務必喺第一站「池袋 Sunshine Bus Terminal」落車（15:30 到東口）！若搭 14:35–14:45 到西口嘅巴士，落車直接將篋寄放西口 Hotel Metropolitan 禮賓部先衝豐島園，慳返 30 分鐘！若出關已過 14:45，即改搭 Skyliner！",
+      stops: [
+        {
+          time: "13:10 – 14:25",
+          type: "交通樞紐",
+          name: "成田國際機場（落機入境 ＆ 直達池袋巴士）",
+          jpName: "成田国際空港",
+          phone: "0476-34-8000",
+          address: "千葉県成田市古込1-1",
+          exitInfo: "入境大堂 1F リムジンバス／高速バス售票櫃檯",
+          payment: "💳 巴士櫃檯可碌卡／IC卡／現金｜車資 ¥2,300 – ¥3,600",
+          img: "images/narita.jpg",
+          mapQuery: "成田国際空港",
+          desc: "過關記得行有貼「上陸許可」貼紙嘅通道！出關即睇時間揀巴士：① 首選 Limousine Bus 14:20(T2)/14:25(T1) 發 ➔ 15:30 到「池袋サンシャインバスターミナル」；② 次選 成田シャトル 14:35(T2)/14:40(T1) 發（16:20 到池袋西口）或 Limousine 14:40(T2)/14:45(T1) 發（16:30 到 Hotel Metropolitan）。",
+          transitNext: {
+            summary: "成田機場 ➔ 池袋（直達巴士 約 70–105 分鐘）",
+            detail: "首選坐到東口「池袋サンシャインバスターミナル」落車行 7 分鐘去 DEL style；若坐西口線則先寄篋於 Hotel Metropolitan 1F 禮賓部。",
+            fromJp: "成田空港",
+            toJp: "池袋",
+            mapOrigin: "成田国際空港",
+            mapDest: "DEL style 池袋東口 by Daiwa Roynet Hotel",
+            backupPlan: "🔄 【後備方案（若出關已過 14:45 或巴士滿座）】即落機場地庫搭「京成 Skyliner」（T1發 14:38 / 14:59 / 15:18，T2遲3-4分鐘）➔ 38分鐘到「日暮里站」➔ 轉 JR 山手線（往池袋・新宿方向，13分鐘）➔「池袋站」東口（全程約 58 分鐘，16:00 前穩到！）。若京成線停駛則搭 JR N'EX 30號(14:45) / 32號(15:14) 去新宿轉山手線。"
+          }
+        },
+        {
+          time: "15:40（或 21:30）",
+          type: "住宿酒店",
+          name: "DEL style 池袋東口 by Daiwa Roynet Hotel",
+          jpName: "DEL style 池袋東口 by Daiwa Roynet Hotel",
+          phone: "03-6811-2880",
+          address: "東京都豊島区南池袋1-20-8",
+          exitInfo: "JR／西武／Metro「池袋站」東口 步行約 2–3 分鐘（1F 直通 7-Eleven）",
+          payment: "💳 可碌信用卡／自助機辦理",
+          img: "images/ikebukuro.jpg",
+          mapQuery: "DEL style 池袋東口 by Daiwa Roynet Hotel",
+          desc: "2021 年新落成、獨立冷暖氣＋乾濕分離設計。若搭早班巴士到東口可先 Check-in 放篋，1F 7-Eleven 可買雞蛋三文治或鹽飯糰墊肚再去浸溫泉；若搭西口巴士可食完晚飯 21:30 先過嚟 Check-in。",
+          transitNext: {
+            summary: "池袋 ➔ 豊島園（西武池袋線 約 15 分鐘）",
+            detail: "由酒店行 3–4 分鐘去「西武池袋站」（主要 2 號月台）搭【西武池袋線 各停・豊島園行】直達；若無直通車，搭準急/各停去「練馬站」同月台轉豊島線（2 分鐘）到「豊島園站」，出站行 2 分鐘。",
+            fromJp: "池袋",
+            toJp: "豊島園",
+            mapOrigin: "西武池袋駅",
+            mapDest: "豊島園 庭の湯"
+          }
+        },
+        {
+          time: "16:25 – 18:35",
+          type: "溫泉 × Collab",
+          name: "豐島園 庭の湯（ReGLOSS Collab 開催中）",
+          jpName: "豊島園 庭の湯",
+          phone: "03-5984-4126",
+          address: "東京都練馬区向山3-25-1",
+          exitInfo: "西武豊島線「豊島園站」步行 2 分鐘／都營大江戶線「豊島園站」A2出口 步行 3 分鐘",
+          payment: "💳 入館＆館內手帶結算支援信用卡／IC卡／現金｜手巾套票約 ¥3,620 + 週邊預算",
+          img: "images/onsen.jpg",
+          mapQuery: "豊島園 庭の湯",
+          desc: "ReGLOSS 新年和裝聯乘（至 2027/1/17）！入場買「コラボ手ぬぐい付き入館券（入館料+¥1,100）」。建議次序：① 先買限量立牌/繪馬/御守/Kerorin桶匙扣 ➔ ② 去 2F「緑水亭」叫杯 ReGLOSS Collab Drink 拎特典杯墊（留肚食 19:30 天婦羅）➔ ③ 浸天然溫泉露天風呂。⚠️ 嚴禁紋身；去室外男女混浴 Bade Zone 需泳衣。務必 18:35 出館搭車返池袋！",
+          foods: [
+            {
+              name: "ReGLOSS 成員監修 Collab Drink（附特典杯墊）",
+              jpOrder: "ReGLOSS コラボドリンク（緑水亭）",
+              note: "建議揀無魚膠粉（ゼラチン）嘅梳打／乳酪飲品拎特典，唔好叫主食以免頂住 19:30 會席！",
+              img: "images/food_pancake.jpg"
+            }
+          ],
+          transitNext: {
+            summary: "豊島園 ➔ 池袋西口 Hotel Metropolitan（約 28 分鐘連步行）",
+            detail: "18:40 搭西武線返「池袋站」（約 15 分鐘），落車後穿過池袋站地下通道往「西口／メトロポリタン口」步行約 10–12 分鐘上 Hotel Metropolitan 2F。",
+            fromJp: "豊島園",
+            toJp: "池袋",
+            mapOrigin: "豊島園駅",
+            mapDest: "ホテルメトロポリタン 日本料理 花むさし"
+          }
+        },
+        {
+          time: "19:30 – 21:15",
+          type: "已訂素食晚餐",
+          name: "日本料理 花むさし（Hotel Metropolitan 2F）",
+          jpName: "ホテルメトロポリタン 日本料理 花むさし",
+          phone: "03-3980-5533",
+          address: "東京都豊島区西池袋1-6-1 ホテルメトロポリタン 2F",
+          exitInfo: "JR「池袋站」メトロポリタン口 步行 1 分鐘／西口 步行 3 分鐘",
+          payment: "💳 可碌信用卡／現金｜Vegan 會席 ¥8,000（已含稅及服務費）",
+          img: "images/food_tempura.jpg",
+          mapQuery: "ホテルメトロポリタン 花むさし 池袋",
+          desc: "✅ 已預訂【ベジタリアン・ヴィーガンコース】！完全唔用鰹魚出汁，安心嘆齊胡麻豆腐、季節野菜田樂、蒸旬菜同主角「脆炸旬野菜天婦羅（配蘿蔔蓉及生薑）」。食飽後散步 10–12 分鐘返東口 DEL style 休息。",
+          foods: [
+            {
+              name: "全素旬野菜天婦羅會席（已預訂 Vegan Course）",
+              jpOrder: "予約済み：ベジタリアン・ヴィーガンコース（野菜天麩羅）",
+              note: "全套 6 道菜無肉無魚高湯，包白飯、素麵豉湯及鮮果甜品。",
+              img: "images/food_tempura.jpg"
+            }
+          ]
+        }
+      ],
+      backupRestaurants: [
+        {
+          slot: "Day 1 下午落機／浸溫泉前墊肚輕食",
+          name: "T's たんたん 成田空港第2ターミナル店（或池袋 1F 7-Eleven）",
+          phone: "0476-32-0031",
+          address: "成田空港 第2ターミナル本館 4F（安檢前一般區域）",
+          payment: "💳 可碌卡／IC卡｜約 ¥1,100–1,400",
+          orderJp: "金胡麻たんたん麺 ／ たまごサンド（7-Eleven）",
+          note: "若喺成田 T2 落機好肚餓又等緊巴士，4F 有全素擔擔麵；或去到池袋酒店樓下 7-Eleven 買雞蛋沙律三文治（たまごサンド，小心唔好買錯火腿ミックス）墊肚。",
+          img: "images/food_egg_sando.jpg",
+          mapQuery: "T'sたんたん 成田空港第2ターミナル店"
+        }
+      ]
+    },
+
+    {
+      day: 2,
+      date: "2027年1月9日（六・三連休首日）",
+      shortDate: "1/9 (六)",
+      title: "明治神宮參拜 ➔ 原宿素食午餐 ➔ 橫濱 Hilton ➔ K-Arena《MUSIC STAGE》DAY 1",
+      hotel: "Hilton Yokohama（橫濱希爾頓酒店）",
+      heroImg: "images/meiji_jingu.jpg",
+      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（明治神宮香油御守＋Coin Locker＋OK超市現金97折買宵夜）",
+      highlights: [
+        "09:00 明治神宮清幽參拜（避開三連休午間人潮）",
+        "原宿／表參道高質素食午餐（素豚骨拉麵／有機和食／鬆餅）",
+        "入住 K-Arena 隔離 Hilton Yokohama ＋ 下午先去 OK 超市買定宵夜",
+        "17:00 開場／18:30 開演《hololive RECORDS MUSIC STAGE 2027》DAY 1"
+      ],
+      alert: "🚨 K-Arena 晚餐荒漠避伏：完場（約 21:15）時 OK 超市（21:30 關）已截入、樓下 Lawson 會被兩萬人掃空！務必喺下午 14:30–16:00 入場前去 OK 超市買定宵夜放 Hilton 雪櫃，並食飽早晚餐先入場！",
+      stops: [
+        {
+          time: "07:45 – 08:35",
+          type: "蛋奶素早餐",
+          name: "コメダ珈琲店 東池袋一丁目店（或酒店附近 Cafe）",
+          jpName: "コメダ珈琲店 東池袋一丁目店",
+          phone: "03-6709-2602",
+          address: "東京都豊島区東池袋1-12-8 富士喜ビル 2F",
+          exitInfo: "DEL style 池袋東口步行約 4 分鐘",
+          payment: "💳 可碌卡／IC卡／現金｜約 ¥600–900",
+          img: "images/food_komeda.jpg",
+          mapQuery: "コメダ珈琲店 東池袋一丁目店",
+          desc: "11:00 前叫任何飲品免費送厚多士 Morning Set！揀 B 餐（手作りたまごペースト 雞蛋沙律）或 C 餐（コメダ特製おぐらあん 紅豆蓉配牛油），蛋奶素神級早餐！",
+          foods: [
+            {
+              name: "Morning 厚多士配紅豆牛油 ／ 手製雞蛋沙律",
+              jpOrder: "モーニング 山食パン（バター）＋ 特製おぐらあん ／ 手作りたまごペースト",
+              note: "飲品配厚多士完全蛋奶素友善，飽肚暖胃。",
+              img: "images/food_komeda.jpg"
+            }
+          ],
+          transitNext: {
+            summary: "池袋 ➔ 明治神宮前〈原宿〉（東京 Metro 副都心線 約 14 分鐘）",
+            detail: "退房帶篋搭【東京 Metro 副都心線（往元町・中華街／渋谷方向）】：可喺「明治神宮前站」（2號出口）或「渋谷站」轉乘層搵大 Coin Locker 鎖篋（備 IC 卡或 ¥100 硬幣×7-8個），輕裝去參拜！（唔好放池袋免走回頭路）。",
+            fromJp: "池袋",
+            toJp: "明治神宮前",
+            mapOrigin: "池袋駅",
+            mapDest: "明治神宮"
+          }
+        },
+        {
+          time: "09:05 – 10:35",
+          type: "神社參拜",
+          name: "明治神宮",
+          jpName: "明治神宮",
+          phone: "03-3379-5511",
+          address: "東京都渋谷区代々木神園町1-1",
+          exitInfo: "JR「原宿站」表參道口／Metro「明治神宮前站」2號出口 步行 1 分鐘入南參道鳥居",
+          payment: "💴 香油錢、御守、御朱印只收現金（備 ¥100 / ¥500 / ¥1,000）",
+          img: "images/meiji_jingu.jpg",
+          mapQuery: "明治神宮",
+          desc: "由大鳥居行碎石路往返本殿約需 50–60 分鐘，著好行嘅鞋。三連休星期六 09:00 到場最舒服清靜，11:00 後人潮會倍增。"
+        },
+        {
+          time: "10:50 – 12:20",
+          type: "素食午餐（主選）",
+          name: "ヴィーガンビストロじゃんがら（原宿）",
+          jpName: "ヴィーガンビストロじゃんがら",
+          phone: "03-3404-5572",
+          address: "東京都渋谷区神宮前1-13-21 シャンゼール原宿2号館 2F",
+          exitInfo: "明治神宮前站 3 號出口步行 1 分鐘／JR 原宿站表參道口步行 3 分鐘（11:00 開門）",
+          payment: "💳 可碌卡／IC卡／QR／現金｜約 ¥1,400–2,000",
+          img: "images/food_vegan_ramen.jpg",
+          mapQuery: "ヴィーガンビストロじゃんがら 原宿",
+          desc: "九州名店「じゃんがら」打造嘅 100% 植物性餐廳！必食濃厚豆乳野菜素豚骨拉麵（こぼんしゃんヴィーガン）同大豆素炸雞，完全無豬骨魚湯，好食到唔似素食！（更多表參道後備餐廳見下方列表）",
+          foods: [
+            {
+              name: "全素濃厚素豚骨拉麵 ＋ 素炸雞",
+              jpOrder: "ヴィーガンらあめん（こぼんしゃん）＋ 大豆ミートの唐揚げ",
+              note: "100% Plant-based 無五葷或含蒜款均有標明，濃郁惹味。",
+              img: "images/food_vegan_ramen.jpg"
+            }
+          ],
+          transitNext: {
+            summary: "明治神宮前／渋谷 ➔ 横浜 ➔ 新高島（副都心線直通東急東橫線 約 33 分鐘）",
+            detail: "拎返大篋，喺「明治神宮前站」或「渋谷站」搭【副都心線 直通 東急東橫線・みなとみらい線（Fライナー特急／急行・往元町・中華街）】：27 分鐘直達「横浜站」，同月台轉下一班「各停」坐 1 個站（2 分鐘）到「新高島站」（4號出口有𨋢，行 5 分鐘到 Hilton）！",
+            fromJp: "明治神宮前",
+            toJp: "新高島",
+            mapOrigin: "明治神宮前駅",
+            mapDest: "ヒルトン横浜"
+          }
+        },
+        {
+          time: "13:30 – 15:00",
+          type: "住宿酒店",
+          name: "Hilton Yokohama（橫濱希爾頓酒店）",
+          jpName: "ヒルトン横浜",
+          phone: "045-641-8000",
+          address: "神奈川県横浜市西区みなとみらい6-2-13",
+          exitInfo: "みなとみらい線「新高島站」4號出口步行 5 分鐘／JR「橫濱站」東口經 SOGO 2F 天橋步行 11 分鐘",
+          payment: "💳 可碌信用卡（入住按金用卡）",
+          img: "images/hilton_yokohama.jpg",
+          mapQuery: "ヒルトン横浜",
+          desc: "與 K-Arena 同屬 Music Terrace 園區，行去會場僅 1–2 分鐘！早到可先寄存行李再去食早晚餐＋行超市，15:00 拎房雪好宵夜。"
+        },
+        {
+          time: "15:15 – 16:30",
+          type: "超市補給＆早晚餐",
+          name: "オーケー みなとみらい店（OK 超市）＆ 樓下 Lawson",
+          jpName: "オーケー みなとみらい店",
+          phone: "045-264-9136",
+          address: "神奈川県横浜市西区みなとみらい6-3-6",
+          exitInfo: "Hilton Yokohama 隔離步行約 3 分鐘（08:30–21:30）",
+          payment: "💴 現金買食品享約 97 折（亦收信用卡但無折）｜記得帶環保袋＋¥100硬幣推車按金",
+          img: "images/food_pizza.jpg",
+          mapQuery: "オーケー みなとみらい店",
+          desc: "演唱會前必做任務！買定名物「自家製大 Pizza（1/4 切件或原個 Margherita / 4種芝士蜜糖）」、雞蛋三文治、生果、乳酪、無魚膠粉布甸放返酒店房雪櫃（留意酒店房無微波爐，揀凍食都好味嘅款式）。同時建議入場前喺 Landmark / 橫濱站食碗 AFURI 素拉麵打底！",
+          foods: [
+            {
+              name: "OK 超市名物：手製瑪格麗特 ／ 4種芝士薄餅",
+              jpOrder: "手作りピザ（マルゲリータ ／ 4種のチーズピザ）",
+              note: "CP值極高（約 ¥500–600），買前確認標籤無ベーコン（煙肉）。",
+              img: "images/food_pizza.jpg"
+            },
+            {
+              name: "日式厚切雞蛋沙律三文治",
+              jpOrder: "たまごサンド（卵サラダ）",
+              note: "放雪櫃完場當宵夜一流，認住純「たまご」唔好買火腿ミックス。",
+              img: "images/food_egg_sando.jpg"
+            }
+          ]
+        },
+        {
+          time: "17:00 開場 ／ 18:30 開演",
+          type: "演唱會 DAY 1",
+          name: "K-Arena 橫濱《hololive RECORDS MUSIC STAGE 2027》DAY 1",
+          jpName: "Kアリーナ横浜",
+          phone: "045-227-9107",
+          address: "神奈川県横浜市西区みなとみらい6-2-14",
+          exitInfo: "Hilton Yokohama 出門口隔離步行 1–2 分鐘即達",
+          payment: "💳 場內賣店多支援無現金支付（IC卡／信用卡／QR）",
+          img: "images/k_arena.jpg",
+          mapQuery: "Kアリーナ横浜",
+          desc: "DAY 1 出演：AZKi / Hakos Baelz / さくらみこ / ReGLOSS！預計約 21:00–21:30 完場。因為住隔離 Hilton，輕裝帶手機、門票、應援棒同膠樽水入場即可，散場 3 分鐘返到房免受退場塞人折磨！"
+        }
+      ],
+      backupRestaurants: [
+        {
+          slot: "Day 2 原宿／表參道午餐後備 ①（高雅和食）",
+          name: "BROWN RICE by NEAL'S YARD REMEDIES（表參道）",
+          phone: "03-5778-5416",
+          address: "東京都渋谷区神宮前5-1-8 1F（表參道站 A1 出口行 2 分鐘，11:30–18:00）",
+          payment: "💳 可碌卡／IC卡｜約 ¥2,200–3,000",
+          orderJp: "季節野菜のせいろ蒸し膳 ／ 一汁三菜ランチ",
+          note: "英國有機品牌旗下全素和食庭園餐廳，玄米飯配蒸旬菜定食極精緻舒服。",
+          img: "images/food_tempura.jpg",
+          mapQuery: "BROWN RICE 表参道"
+        },
+        {
+          slot: "Day 2 原宿／表參道午餐後備 ②（神級鬆餅／全素漢堡）",
+          name: "bills 表参道 ／ Mr.FARMER 表参道店",
+          phone: "03-5772-1133",
+          address: "東京都渋谷区神宮前4-30-3 東急プラザ表参道原宿 7F（bills）",
+          payment: "💳 可碌卡／IC卡｜約 ¥2,000–2,800",
+          orderJp: "リコッタパンケーキ（bills）／ ヴィーガンバーガー（Mr.FARMER）",
+          note: "蛋奶素想食世界級 Ricotta 芝士熱香餅揀 bills；想早食（09:00開）全素漢堡沙律揀 Mr.FARMER（03-5413-4215）。",
+          img: "images/food_pancake.jpg",
+          mapQuery: "bills 表参道"
+        },
+        {
+          slot: "Day 2 / Day 3 橫濱入場前早晚餐推薦 ①",
+          name: "AFURI 横浜ランドマークプラザ店",
+          phone: "045-307-0787",
+          address: "神奈川県横浜市西区みなとみらい2-2-1 ランドマークプラザ 1F（11:00–22:00）",
+          payment: "💳 完全無現金店（只收信用卡／IC卡／電子支付，不收現金！）｜約 ¥1,490",
+          orderJp: "彩り野菜のヴィーガンらーめん",
+          note: "100% 植物性野菜湯底配時令蔬菜拉麵，清爽好味；注意 AFURI 只收卡／Suica 唔收現金！",
+          img: "images/food_vegan_ramen.jpg",
+          mapQuery: "AFURI 横浜ランドマークプラザ"
+        },
+        {
+          slot: "Day 2 / Day 3 橫濱入場前早晚餐推薦 ②",
+          name: "ちゃぶとん（CHABUTON）ヨドバシ横浜店",
+          phone: "045-317-4702",
+          address: "神奈川県横浜市西区北幸1-2-7 ヨドバシ横浜 B2F（橫濱站西口直通，11:00–23:00）",
+          payment: "💳 可碌卡／IC卡／現金｜約 ¥1,200–1,600",
+          orderJp: "ヴィーガンらぁ麺 ＋ ヴィーガン餃子",
+          note: "米芝蓮推介拉麵師傅主理，罕有提供全素拉麵＋全素煎餃！",
+          img: "images/food_tantanmen.jpg",
+          mapQuery: "ちゃぶ屋とんこつらぁ麺 CHABUTON ヨドバシ横浜店"
+        }
+      ]
+    },
+
+    {
+      day: 3,
+      date: "2027年1月10日（日・三連休次日）",
+      shortDate: "1/10 (日)",
+      title: "Hilton 早餐 ➔ Gym ➔ 橫濱中華街媽祖廟 & 銅鑼燒 ➔ K-Arena《MUSIC STAGE》DAY 2",
+      hotel: "Hilton Yokohama（橫濱希爾頓酒店）",
+      heroImg: "images/mazu_temple.jpg",
+      dailyCashTip: "💴 當日建議隨身現金：約 ¥6,000–8,000（媽祖廟線香御守 ¥500–1,500 ＋ 中華街素食小店 ＋ 銅鑼燒手信）",
+      highlights: [
+        "08:15 Hilton 3F「Parade」自助早餐（記住 09:20 截入場！）",
+        "09:45 Hilton 5F 健身室做 Gym（必須自備波鞋及運動衫褲）",
+        "橫濱中華街「橫濱媽祖廟」參拜 ＋ 正宗台灣素食午餐",
+        "元町／馬車道名物銅鑼燒 ＋ 18:30《MUSIC STAGE》DAY 2"
+      ],
+      alert: "🚨 兩大酒店鐵律：① 早餐 09:20 Last Entry（09:25 落去會入唔到）；② 5F Gym 無波鞋運動衫租借！另外中華街街邊菜包／炒麵多含豬油蠔油，請直入「好記園」或「萬和樓」叫素食餐牌！",
+      stops: [
+        {
+          time: "08:15 – 10:45",
+          type: "酒店早餐 ＆ Gym",
+          name: "Hilton Yokohama（3F Parade 早餐 ➔ 5F Fitness Center）",
+          jpName: "ヒルトン横浜 オールデイダイニング Parade",
+          phone: "045-641-8000",
+          address: "神奈川県横浜市西区みなとみらい6-2-13（3F / 5F）",
+          exitInfo: "酒店內直達",
+          payment: "💳 已包早餐／房客免費使用 Gym",
+          img: "images/hilton_yokohama.jpg",
+          mapQuery: "ヒルトン横浜",
+          desc: "08:15–09:15 嘆自助早餐（09:20 截入場！奄列站可叫 Cheese & Mushroom Omelette，避開日式魚高湯煮物及煙肉）。食完返房抖 30 分鐘消化，09:45 著自備波鞋運動衫去 5F 操 Gym，沖埋涼清爽出門！",
+          transitNext: {
+            summary: "新高島 ➔ 元町・中華街（みなとみらい線 直達 6 分鐘）",
+            detail: "行 5 分鐘去「新高島站」，搭【みなとみらい線 各停・元町・中華街行】（每 7–8 分鐘一班，坐 4 個站僅 6 分鐘）到終點「元町・中華街站」，3號（中華街）出口行 3 分鐘。",
+            fromJp: "新高島",
+            toJp: "元町・中華街",
+            mapOrigin: "新高島駅",
+            mapDest: "横濱媽祖廟"
+          }
+        },
+        {
+          time: "12:00 – 12:45",
+          type: "廟宇參拜",
+          name: "橫濱媽祖廟",
+          jpName: "横濱媽祖廟",
+          phone: "045-681-0909",
+          address: "神奈川県横浜市中区山下町136",
+          exitInfo: "みなとみらい線「元町・中華街站」3號出口 步行約 3 分鐘（09:00–19:00）",
+          payment: "💴 線香（5支一套 ¥500）、金紙、求籤只收現金",
+          img: "images/mazu_temple.jpg",
+          mapQuery: "横濱媽祖廟",
+          desc: "色彩華麗嘅道教媽祖廟，除咗保佑平安順風，亦有供奉月下老人、文昌帝君等；廟內有職員細心教點樣順序參拜 5 個香爐。"
+        },
+        {
+          time: "12:50 – 14:00",
+          type: "台灣素食午餐",
+          name: "好記園（橫濱中華街・媽祖廟同街 1 分鐘）",
+          jpName: "好記園 横浜中華街",
+          phone: "045-641-8868",
+          address: "神奈川県横浜市中区山下町106（南門シルクロード沿い）",
+          exitInfo: "由橫濱媽祖廟沿南門絲綢之路步行 1 分鐘（11:00–21:00）",
+          payment: "💴 現金優先（部分卡適用，建議備現金）｜約 ¥1,200–1,800",
+          img: "images/food_taiwan_veg.jpg",
+          mapQuery: "好記園 横浜中華街",
+          desc: "中華街極罕有設有專門【台灣素食／ベジタリアンメニュー】嘅家庭料理店！大豆素炸雞套餐、素魯肉飯、素水餃、素麻婆豆腐全部無肉無豬油（如唔食五葷蔥蒜亦可同老闆講）。",
+          foods: [
+            {
+              name: "台灣素食套餐（大豆炸雞／素水餃／素麻婆豆腐）",
+              jpOrder: "ベジタリアン（素食）メニュー：ヘルシーセット ／ 野菜水餃子",
+              note: "入座直接指明要睇「素食（ベジタリアン）メニュー」最穩陣！",
+              img: "images/food_taiwan_veg.jpg"
+            }
+          ]
+        },
+        {
+          time: "14:05 – 15:15",
+          type: "名物甜品",
+          name: "横浜元町 香炉庵 元町本店（銅鑼燒名店）",
+          jpName: "横浜元町 香炉庵 元町本店",
+          phone: "045-663-8866",
+          address: "神奈川県横浜市中区元町1-40",
+          exitInfo: "由媽祖廟往元町商店街方向步行約 5 分鐘（10:00–18:00）",
+          payment: "💳 可碌卡／IC卡／現金｜約 ¥250–1,500",
+          img: "images/food_dorayaki.jpg",
+          mapQuery: "横浜元町 香炉庵 元町本店",
+          desc: "橫濱最具代表性創作和菓子店！必買招牌「黒糖どらやき（沖繩黑糖紅豆銅鑼燒）」，餅皮煙韌軟熟。（想堂食即煎熱銅鑼燒皮配牛油楓糖，可搭 2 個站去馬車道「文明堂茶館 ル・カフェ」，見下方後備！）",
+          foods: [
+            {
+              name: "招牌沖繩黑糖銅鑼燒",
+              jpOrder: "黒糖どらやき",
+              note: "麵粉、雞蛋、沖繩黑糖、北海道紅豆製成，蛋奶素安心享用（季節限定慕絲款留意有無ゼラチン）。",
+              img: "images/food_dorayaki.jpg"
+            }
+          ],
+          transitNext: {
+            summary: "元町・中華街 ➔ 新高島（みなとみらい線 直達 6 分鐘）",
+            detail: "於「元町・中華街站」（5號元町口最近香炉庵！）搭【みなとみらい線 各停・渋谷／池袋方面】坐 4 個站（6 分鐘）返「新高島站」回 Hilton 抖陣、補充宵夜。",
+            fromJp: "元町・中華街",
+            toJp: "新高島",
+            mapOrigin: "元町・中華街駅",
+            mapDest: "ヒルトン横浜"
+          }
+        },
+        {
+          time: "17:00 開場 ／ 18:30 開演",
+          type: "演唱會 DAY 2",
+          name: "K-Arena 橫濱《hololive RECORDS MUSIC STAGE 2027》DAY 2",
+          jpName: "Kアリーナ横浜",
+          phone: "045-227-9107",
+          address: "神奈川県横浜市西区みなとみらい6-2-14",
+          exitInfo: "Hilton Yokohama 隔離步行 1–2 分鐘",
+          payment: "💳 場內支援無現金支付",
+          img: "images/k_arena.jpg",
+          mapQuery: "Kアリーナ横浜",
+          desc: "DAY 2 出演：角巻わため / Kobo Kanaeru / 白上フブキ / FLOW GLOW！兩日時間同樣係 17:00 開場／18:30 開演，約 21:15 完場返 Hilton 房休息。"
+        }
+      ],
+      backupRestaurants: [
+        {
+          slot: "Day 3 中華街素食午餐後備",
+          name: "萬和樓（ばんわろう・關帝廟旁台灣老字號）",
+          phone: "045-663-3113",
+          address: "神奈川県横浜市中区山下町139（媽祖廟步行 3 分鐘，11:00–21:00）",
+          payment: "💴 只收現金為主｜約 ¥1,100–1,800",
+          orderJp: "素食（精進料理）メニュー：麻醤麺（ゴマだれ麺）＋ 素水餃子",
+          note: "1995 年創業老店，有獨立一頁台灣素食 Menu，麻醬麵同素水餃口碑極好。",
+          img: "images/food_taiwan_veg.jpg",
+          mapQuery: "萬和樓 横浜中華街"
+        },
+        {
+          slot: "Day 3 橫濱銅鑼燒其他名店選擇 ①（堂食即煎皮）",
+          name: "文明堂茶館 ル・カフェ（馬車道）",
+          phone: "045-243-0002",
+          address: "神奈川県横浜市中区伊勢佐木町1-5-3 文明堂ビル 1F（馬車道站／関内站行 4 分鐘）",
+          payment: "💳 可碌卡／IC卡／現金｜約 ¥900–1,400",
+          orderJp: "パステル（焼きたて三笠山）バター＆シロップ・生クリーム",
+          note: "即叫即用銅板煎起熱辣辣銅鑼燒皮「パステル」，配牛油、糖漿或鮮忌廉，蛋奶素夢幻下午茶！",
+          img: "images/food_pancake.jpg",
+          mapQuery: "文明堂茶館 ル・カフェ 横浜"
+        },
+        {
+          slot: "Day 3 橫濱銅鑼燒其他名店選擇 ②（明治老字號）",
+          name: "金米堂本店（きんぺいどう）",
+          phone: "045-641-6532",
+          address: "神奈川県横浜市中区石川町2-60（JR 石川町站元町口行 1 分鐘／媽祖廟行 8 分鐘）",
+          payment: "💴 現金為主｜約 ¥250–1,200",
+          orderJp: "梅どら焼き（MOTOMACHI焼印）",
+          note: "明治 25 年創業手燒銅鑼燒，白豆沙配原粒青梅甘露煮清爽特別。",
+          img: "images/food_dorayaki.jpg",
+          mapQuery: "金米堂本店 横浜"
+        },
+        {
+          slot: "Day 3 港未來酒店級素食早晚餐備選",
+          name: "カフェ トスカ（Café Tosca・橫濱 Bay Hotel 東急 2F）",
+          phone: "045-682-2218",
+          address: "神奈川県横浜市西区みなとみらい2-3-7（みなとみらい站直通）",
+          payment: "💳 可碌信用卡｜約 ¥2,800–4,200",
+          orderJp: "オリエンタルベジタリアンメニュー：大豆ミートソースのパスタ ／ ムングダルカレー",
+          note: "常設全素單點餐牌（連五葷都走埋），環境開揚舒適。",
+          img: "images/food_royalhost_curry.jpg",
+          mapQuery: "カフェ トスカ 横浜ベイホテル東急"
+        }
+      ]
+    },
+
+    {
+      day: 4,
+      date: "2027年1月11日（一・公眾假期「成人の日」）",
+      shortDate: "1/11 (一・紅日)",
+      title: "Hilton 早餐 ➔ 秋葉原買象印 NX-AB10 ➔ 德大寺 ➔ 淺草龜十/CoCo壹/Rockza ➔ 新宿 Pit Inn Jazz",
+      hotel: "Super Hotel Premier 秋葉原",
+      heroImg: "images/sensoji.jpg",
+      dailyCashTip: "💴 全程現金需求最高一日！必備現金：龜十(~¥3,500) + Rockza(¥6,000) + 德大寺/淺草寺(~¥2,000) + 黑貓紙箱(¥330) + Pit Inn(~¥4,500) ≈ ¥17,000；若飯煲揀 Kakaku 現金價再加 ~¥105,000！",
+      highlights: [
+        "08:00 起身食 Hilton 早餐 ➔ 09:35 退房（去到秋葉原剛好 Wink 開咗門，零呆等！）",
+        "Wink Digital 買象印 NX-AB10（連箱 ~10.5kg，2分鐘放返 Super Hotel＋買黑貓14號箱）",
+        "上野德大寺 ➔ 淺草排龜十銅鑼燒 ➔ CoCo壱番屋素咖哩 ➔ 14:00 淺草 Rockza 第1場",
+        "18:00 新宿 AIN SOPH. 素食晚餐 ➔ 19:00 新宿 Pit Inn 爵士樂 ➔ 都營新宿線 13 分鐘直返酒店"
+      ],
+      alert: "🚨 今日係紅日「成人之日」：① 淺草龜十隻收現金且極多人排，12:05 一出銀座線 1 號出口即排！② 淺草 Rockza 必須睇第 1 場（14:00–15:50，當日窗口買飛唔使預訂），睇第 2 場會趕唔切新宿食飯同 19:00 Pit Inn 入場！③ 買大紙箱去黑貓營業所（¥330），郵局無 140 箱賣！",
+      stops: [
+        {
+          time: "08:00 起身 ／ 08:20 – 09:35",
+          type: "早餐＆退房",
+          name: "Hilton Yokohama（早餐後 09:35 悠閒退房）",
+          jpName: "ヒルトン横浜",
+          phone: "045-641-8000",
+          address: "神奈川県横浜市西区みなとみらい6-2-13",
+          exitInfo: "退房後步行約 11 分鐘往 JR 橫濱站（或新高島搭 1 站去橫濱）",
+          payment: "💳 已包早餐｜退房結算可碌卡",
+          img: "images/hilton_yokohama.jpg",
+          mapQuery: "ヒルトン横浜",
+          desc: "完全唔使 7 點起身！08:20 落 3F 食早餐（09:20 Last Entry 前入座即可），09:35 退房出發，去到秋葉原剛好 10:40 無縫直入已開門嘅 Wink Digital！（切勿遲過 10:00 先退房，否則紅日排龜十會趕唔切 14:00 睇 Show）。",
+          transitNext: {
+            summary: "横浜 ➔ 秋葉原（JR 上野東京線轉山手線 約 38 分鐘 ／ 京濱東北線直達 44 分鐘）",
+            detail: "【最快】JR 橫濱站(7・8號月台)搭 JR 上野東京線（往宇都宮/高崎，26分鐘）到「東京站」轉山手線/京濱東北線（往上野，4分鐘）到「秋葉原站」；【免轉車】JR 橫濱站(4號月台)搭 JR 京濱東北線快速（往大宮）一程直達「秋葉原站」中央改札出。",
+            fromJp: "横浜",
+            toJp: "秋葉原",
+            mapOrigin: "横浜駅",
+            mapDest: "スーパーホテルPremier秋葉原"
+          }
+        },
+        {
+          time: "10:40 – 11:20",
+          type: "放篋 ➔ 買飯煲 ➔ 買140紙箱",
+          name: "Super Hotel Premier 秋葉原 ＆ Wink Digital ＆ 黑貓營業所",
+          jpName: "ウインクデジタル 秋葉原店",
+          phone: "03-5298-3537",
+          address: "東京都千代田区神田須田町2-7-2 アーバンセンター神田須田町1F（Wink Digital）",
+          exitInfo: "Super Hotel Premier 秋葉原（神田須田町2-25-8，電話 03-6671-9000）行去 Wink 僅 2 分鐘",
+          payment: "💴 Kakaku 門市價只收現金不免稅（約 ¥102,000）｜💳 WiNK PREMIUM 免稅櫃檯可碌卡（帶貼紙護照現場比價！）",
+          img: "images/item_rice_cooker.jpg",
+          mapQuery: "ウインクデジタル 秋葉原",
+          desc: "① 10:40 先喺 Super Hotel Premier 放低大篋 ➔ ② 10:45 行 2 分鐘去 Wink Digital（10:30開）買已留貨嘅「象印 炎舞炊き NX-AB10」（連箱重約 9.5–10.5kg，外箱約 32×41×30.5cm）➔ ③ 搬返酒店一齊寄存！順路可過萬世橋行 4 分鐘去「ヤマト運輸 秋葉原駅前営業所」（外神田1-15-8，紅日照開 09:00–19:30）用 ¥330 買定塊「クロネコボックス 14（140サイズ，內寸 39×59×38cm）」＋封箱膠紙放酒店！",
+          foods: [
+            {
+              name: "入手目標：象印 炎舞炊き NX-AB10（5.5合）＋ 黑貓 14 號箱",
+              jpOrder: "象印 炎舞炊き NX-AB10 ／ クロネコボックス 14（140サイズ）",
+              note: "郵局無 140 箱賣！黑貓 14 號箱放完原箱四圍仲有 3.5–9cm 塞衫防撞，三邊和 140cm 完美合乎航空 ≤158cm 規定。",
+              img: "images/item_rice_cooker.jpg"
+            }
+          ],
+          transitNext: {
+            summary: "秋葉原 ➔ 御徒町（JR 山手線／京濱東北線 坐 1 個站 2 分鐘）",
+            detail: "於 JR 秋葉原站（1・2號月台）搭往上野方向列車，2 分鐘到「御徒町站」，北口出轉入アメ横行 2 分鐘即到。",
+            fromJp: "秋葉原",
+            toJp: "御徒町",
+            mapOrigin: "秋葉原駅",
+            mapDest: "摩利支天 徳大寺"
+          }
+        },
+        {
+          time: "11:25 – 11:50",
+          type: "寺院參拜",
+          name: "摩利支天 德大寺（上野阿美橫丁）",
+          jpName: "摩利支天 徳大寺",
+          phone: "03-3831-7926",
+          address: "東京都台東区上野4-6-2",
+          exitInfo: "JR「御徒町站」北口步行 2 分鐘／銀座線「上野廣小路站」步行 3 分鐘（06:30–18:30）",
+          payment: "💴 香油、御守、御朱印只收現金",
+          img: "images/tokudaiji.jpg",
+          mapQuery: "摩利支天 徳大寺 上野",
+          desc: "日本三大摩利支天之一，坐落於熱鬧阿美橫丁二樓，以除厄開運、保佑旅途與勝負運聞名。",
+          transitNext: {
+            summary: "上野広小路 ➔ 浅草（東京 Metro 銀座線 直達 5 分鐘）",
+            detail: "由德大寺行 3 分鐘落「上野広小路站」，搭【東京 Metro 銀座線・浅草行】（坐 3 個站，5 分鐘）到終點「浅草站」，務必行【1號 雷門出口】一上地面對面馬路就係龜十！",
+            fromJp: "上野広小路",
+            toJp: "浅草",
+            mapOrigin: "上野広小路駅",
+            mapDest: "亀十 浅草"
+          }
+        },
+        {
+          time: "12:05 – 13:00",
+          type: "東京三大銅鑼燒",
+          name: "御菓子司 龜十（浅草）",
+          jpName: "御菓子司 亀十",
+          phone: "03-3841-2210",
+          address: "東京都台東区雷門2-18-11",
+          exitInfo: "東京 Metro 銀座線「浅草站」1號出口過馬路即達（10:00–19:00，賣完即止）",
+          payment: "💴 100% 只收現金（不可碌卡／不可用 IC 卡！）｜每個約 ¥430",
+          img: "images/food_kameju.jpg",
+          mapQuery: "亀十 浅草",
+          desc: "成人之日紅日必排長龍（預 45–60 分鐘），下午極易賣晒所以一到淺草即排！鬆軟似班戟嘅手燒餅皮，黑餡（大納言紅豆）同白餡（手亡豆）兩款原材料都只有「糖、麵粉、雞蛋、豆、膨張劑」，無豬油無魚膠粉，蛋奶素 100% 食得！保質期 3 日（1/11買剛好帶返香港食，記得手提上機免壓扁）。",
+          foods: [
+            {
+              name: "龜十銅鑼燒（黑豆沙 ／ 白豆沙）",
+              jpOrder: "どら焼き（黒あん ／ 白あん）",
+              note: "只收現金！黑白兩味各有特色，建議兩款都買。",
+              img: "images/food_dorayaki.jpg"
+            }
+          ]
+        },
+        {
+          time: "13:00 – 13:35",
+          type: "極速素食午餐",
+          name: "CoCo壱番屋 東武浅草駅前店",
+          jpName: "カレーハウスCoCo壱番屋 東武浅草駅前店",
+          phone: "03-5806-3551",
+          address: "東京都台東区花川戸1-3-2 井門浅草ビル",
+          exitInfo: "由「龜十」過馬路步行僅 2–3 分鐘（銀座線/東武淺草站旁，11:00–24:00）",
+          payment: "💳 可碌卡／IC卡／QR／現金｜約 ¥900–1,350",
+          img: "images/food_coco_curry.jpg",
+          mapQuery: "CoCo壱番屋 東武浅草駅前店",
+          desc: "紅日快靚正首選！確定供應無動物性原料嘅「ココイチベジカレー（Veggie Curry）」。平板落單必揀ベジソース素汁底，蛋奶素推薦加配滑蛋＋芝士＋菠菜或茄子，5–8 分鐘上枱，食完穿過淺草寺行去 Rockza 時間超充裕！",
+          foods: [
+            {
+              name: "CoCo壹全素咖哩底 ＋ 滑蛋 ＋ 芝士 ＋ 菠菜",
+              jpOrder: "ココイチベジカレー ＋ スクランブルエッグ ＋ チーズ ＋ ほうれん草",
+              note: "⚠️ 必認明「ココイチベジカレー」專頁落單（普通ポーク/ビーフ汁含肉）！",
+              img: "images/food_coco_curry.jpg"
+            }
+          ]
+        },
+        {
+          time: "13:35 – 15:55（及 16:00–16:50 補行）",
+          type: "淺草寺 ＆ 劇場睇 Show",
+          name: "淺草寺（穿過本堂）➔ 淺草 Rockza（第 1 場 14:00–15:50）",
+          jpName: "浅草ロック座",
+          phone: "03-3844-0693",
+          address: "東京都台東区浅草2-10-12",
+          exitInfo: "由東武淺草站穿過淺草寺本堂往西行去「浅草六区」約 10–12 分鐘（近 TX 淺草站）",
+          payment: "💴 當日窗口買飛（一般 ¥6,000，建議備現金；唔使預先網上買飛）",
+          img: "images/asakusa_rockza.jpg",
+          mapQuery: "浅草ロック座",
+          desc: "日本最具藝術感與歷史嘅殿堂級劇場！13:30 開場、第 1 場 14:00–15:50。全場自由席＋不清場制，13:40–13:50 即場買飛入場即可（就算遲幾分鐘開演後亦隨時入得）。⚠️ 場內絕對嚴禁影相拍片，手機請收好。15:50 完場後仲有近 1 小時可慢慢補行淺草寺影成人之日熱鬧氣氛！",
+          transitNext: {
+            summary: "田原町 ➔ 赤坂見附（對面月台零步行轉車）➔ 新宿三丁目（約 32 分鐘）",
+            detail: "由 Rockza 行 6–7 分鐘去銀座線「田原町站」（比淺草站近又少人！）搭【銀座線・渋谷行】（19分鐘）到「赤坂見附站」➔ 直接行過對面月台轉【丸ノ内線・荻窪行】（9分鐘）到「新宿三丁目站」，【C5 出口】一上地面即到晚餐店同 Pit Inn！",
+            fromJp: "田原町(東京都)",
+            toJp: "新宿三丁目",
+            mapOrigin: "浅草ロック座",
+            mapDest: "AIN SOPH. Journey 新宿"
+          }
+        },
+        {
+          time: "18:00 – 18:55",
+          type: "高質全素晚餐",
+          name: "AIN SOPH. Journey 新宿店（Pit Inn 行 2 分鐘）",
+          jpName: "AIN SOPH. Journey 新宿店",
+          phone: "050-3503-8688",
+          address: "東京都新宿区新宿3-8-9 新宿Qビル B1F–2F",
+          exitInfo: "都營新宿線／Metro「新宿三丁目站」C5 出口步行 1 分鐘（晚市 18:00–21:30）",
+          payment: "💳 可碌信用卡／IC卡／現金｜約 ¥2,500–3,800",
+          img: "images/food_vegan_burger.jpg",
+          mapQuery: "AIN SOPH. Journey 新宿",
+          desc: "東京人氣第一全素餐廳，位置就喺新宿 Pit Inn 隔離街口！建議預先上網 Book 定 18:00 開門頭輪位，必試植物肉芝士漢堡、大豆素炸雞、西班牙素飯或招牌「天國鬆餅」，18:55 埋單行 2 分鐘直入 Pit Inn！",
+          foods: [
+            {
+              name: "全素植物肉芝士漢堡 ／ 招牌天國鬆餅",
+              jpOrder: "リプルチーズバーガー ／ 天使のパンケーキ",
+              note: "全店 100% Vegan 無任何肉魚成分，擺盤味道極高質。",
+              img: "images/food_vegan_burger.jpg"
+            }
+          ]
+        },
+        {
+          time: "19:00 開場 ／ 19:30 開演（約 22:00 完場）",
+          type: "傳奇 Jazz Live",
+          name: "新宿 Pit Inn（新宿ピットイン）",
+          jpName: "新宿ピットイン",
+          phone: "03-3354-2024",
+          address: "東京都新宿区新宿2-12-4 アコードビル B1F",
+          exitInfo: "「新宿三丁目站」C5／C8 出口步行 2–3 分鐘",
+          payment: "💴 現金優先（門票一般約 ¥3,850–4,400 連 1 Drink，部分支援卡，備現金最穩）",
+          img: "images/shinjuku_jazz.jpg",
+          mapQuery: "新宿ピットイン",
+          desc: "1965 年創立嘅日本爵士樂聖地！⚠️ 注意夜の部係【19:00 開場 Open ／ 19:30 開演 Start】，按事前官網預約嘅「整理番號」順序入場揀位，所以 19:00 前到場最好！通常演兩節（2 Sets）至 22:00 左右。",
+          transitNext: {
+            summary: "新宿三丁目 ➔ 岩本町（都營新宿線 直達 13 分鐘免轉車！）",
+            detail: "完場行 2 分鐘落「新宿三丁目站」搭【都營新宿線（往本八幡方向）】，一程直達「岩本町站」（僅 13 分鐘！），【A3 出口】上地面行 2 分鐘即返到 Super Hotel Premier 秋葉原 Check-in 拎房裝箱打包飯煲！",
+            fromJp: "新宿三丁目",
+            toJp: "岩本町",
+            mapOrigin: "新宿ピットイン",
+            mapDest: "スーパーホテルPremier秋葉原"
+          }
+        }
+      ],
+      backupRestaurants: [
+        {
+          slot: "Day 4 淺草午餐後備 ①",
+          name: "まるごとVeganダイニング浅草",
+          phone: "03-5830-8134",
+          address: "東京都台東区花川戸1-3-1（銀座線淺草站行 2 分鐘，近 CoCo壹）",
+          payment: "💳 可碌卡／現金｜約 ¥1,500–2,200",
+          orderJp: "ヴィーガン唐揚げ定食 ／ ヴィーガンバーガー",
+          note: "100% 全素餐廳，無五葷選項亦有提供。",
+          img: "images/food_vegan_burger.jpg",
+          mapQuery: "まるごとVeganダイニング浅草"
+        },
+        {
+          slot: "Day 4 淺草午餐後備 ②",
+          name: "SUKE6 DINER（スケロクダイナー）",
+          phone: "03-5830-3367",
+          address: "東京都台東区花川戸1-11-1（淺草站行 4 分鐘，08:00–18:00）",
+          payment: "💳 可碌卡／IC卡／現金｜約 ¥1,400–1,900",
+          orderJp: "アボカド＆エッグトースト ／ フライパンケーキ",
+          note: "自家天然酵母麵包工廠併設 Cafe，牛油果煎蛋多士同鐵鍋鬆餅好出名。",
+          img: "images/food_komeda.jpg",
+          mapQuery: "SUKE6 DINER 浅草"
+        },
+        {
+          slot: "Day 4 秋葉原素食備選（若早咗喺秋葉原食）",
+          name: "こまきしょくどう 鎌倉不識庵",
+          phone: "03-5577-5358",
+          address: "東京都千代田区神田練塀町8-2 CHABARA内（秋葉原站電氣街口行 2 分鐘，11:00–20:00）",
+          payment: "💳 可碌卡／IC卡／現金｜約 ¥1,300–1,700",
+          orderJp: "精進料理定食（車麩のフライなど）",
+          note: "寺院料理傳人主理嘅日式精進料理定食，健康好味。",
+          img: "images/food_tempura.jpg",
+          mapQuery: "こまきしょくどう 鎌倉不識庵 秋葉原"
+        }
+      ]
+    },
+
+    {
+      day: 5,
+      date: "2027年1月12日（二）",
+      shortDate: "1/12 (二)",
+      title: "東京站 Hololive Shop ➔ 秋葉原 3 店快閃 ➔ Royal Host 素咖哩 ➔ 成田 16:50 機",
+      hotel: "返程（16:50 成田起飛）",
+      heroImg: "images/tokyo_station.jpg",
+      dailyCashTip: "💴 當日建議剩餘現金／卡：動漫店、Royal Host、Skyliner 全部可碌卡！預留 ¥2,000–3,000 現金備用（如截的士去東京站搭後備巴士亦只係 ~¥1,200）",
+      highlights: [
+        "09:30 退房將大篋＋打包好嘅 140 箱飯煲寄存喺 Super Hotel 前台",
+        "10:00 準時入場東京站一番街 Hololive Official Shop",
+        "11:00 準時連環快閃秋葉原 Kotobukiya ➔ Fandom Akiba ➔ Rashinban",
+        "12:15 Royal Host 食 NIKUVEGE 素咖哩 ➔ 13:20 拎篋搭 Skyliner 14:23 到成田"
+      ],
+      alert: "🚨 動線黃金法則：① 東京站 Hololive 10:00 開，秋葉原壽屋/Fandom/Rashinban 新館全部 11:00 開，所以一定係「10:00 東京站 ➔ 11:00 返秋葉原」！（大篋放秋葉原酒店唔使拖去東京站迷宮搵櫃）。② Royal Host 必避開牛湯底「焗洋蔥湯」！③ 最遲 13:20 喺秋葉原上車去日暮里轉 13:40 Skyliner！",
+      stops: [
+        {
+          time: "08:30 – 09:40",
+          type: "早餐＆退房寄存",
+          name: "Super Hotel Premier 秋葉原（寄存大篋＋140箱飯煲）",
+          jpName: "スーパーホテルPremier秋葉原",
+          phone: "03-6671-9000",
+          address: "東京都千代田区神田須田町2-25-8",
+          exitInfo: "JR 秋葉原站步行 4 分鐘",
+          payment: "💳 自助退房無須手續",
+          img: "images/akihabara.jpg",
+          mapQuery: "スーパーホテルPremier秋葉原",
+          desc: "可食酒店早餐（或 08:30 先去 Royal Host 食銅板 Pancake 早午餐）。09:30 退房將大篋＋封好嘅 140 箱飯煲寄存前台，一身輕裝搭 4 分鐘 JR 去東京站！",
+          transitNext: {
+            summary: "秋葉原 ➔ 東京（JR 山手線／京濱東北線 4 分鐘）",
+            detail: "於 JR 秋葉原站（3號月台）搭往東京・品川方向列車，坐 2 個站（4 分鐘）到「東京站」，跟指示牌往【八重洲地下中央口】改札出站即見「東京駅一番街 B1 東京キャラクターストリート」。",
+            fromJp: "秋葉原",
+            toJp: "東京",
+            mapOrigin: "秋葉原駅",
+            mapDest: "hololive production official shop in Tokyo Station"
+          }
+        },
+        {
+          time: "10:00 – 10:40",
+          type: "官方專門店",
+          name: "hololive production official shop in Tokyo Station",
+          jpName: "hololive production official shop in Tokyo Station",
+          phone: "03-6275-6922",
+          address: "東京都千代田区丸の内1-9-1 東京駅一番街 B1F 東京キャラクターストリート",
+          exitInfo: "JR「東京站」八重洲地下中央口改札外即達（10:00–20:30）",
+          payment: "💳 可碌信用卡／IC卡／QR／現金（滿額可辦東京一番街免稅櫃檯退稅，留意排隊時間）",
+          img: "images/tokyo_station.jpg",
+          mapQuery: "hololive production official shop in Tokyo Station",
+          desc: "10:00 一開門入場最少人！掃齊東京站限定車長風立牌、徽章及名產禮盒。（⚠️ 記得預先睇官方 X 確認 1/9–10 Live 後有無實施 LivePocket 整理券）。",
+          transitNext: {
+            summary: "東京 ➔ 秋葉原（JR 山手線／京濱東北線 4 分鐘）",
+            detail: "買完入返八重洲地下中央口，上 4・5 號月台搭往上野・秋葉原方向列車，4 分鐘返到「秋葉原站」（電氣街口出）。",
+            fromJp: "東京",
+            toJp: "秋葉原",
+            mapOrigin: "東京駅",
+            mapDest: "コトブキヤ秋葉原館"
+          }
+        },
+        {
+          time: "11:00 – 12:15",
+          type: "秋葉原 3 店快閃",
+          name: "Kotobukiya（壽屋）➔ Fandom Akiba ➔ Rashinban（指南針）",
+          jpName: "コトブキヤ秋葉原館 ／ Fandom Akiba ／ らしんばん秋葉原店新館",
+          phone: "03-5298-6300",
+          address: "東京都千代田区外神田1-8-8（壽屋）／ 外神田1-14-1（Fandom）／ 外神田1-7-6 AKIBAカルチャーズZONE（Rashinban新館）",
+          exitInfo: "JR「秋葉原站」電氣街口步行 2–4 分鐘（三間舖互相只隔 1–2 分鐘腳程！）",
+          payment: "💳 三間均支援信用卡／IC卡／現金（滿 ¥5,500 帶貼紙護照可免稅）",
+          img: "images/kotobukiya.jpg",
+          mapQuery: "Fandom Akiba 秋葉原",
+          desc: "三間都係 11:00 準時開門（Radio 會館 5F 嘅 Rashinban 則 10:00 開）！每間精準行 20–25 分鐘：① 壽屋（03-5298-6300）睇官方 Hololive 專櫃 ➔ ② Fandom Akiba（03-6262-9050）全棟 VTuber 中古稀有週邊尋寶 ➔ ③ Rashinban 新館（03-5298-2100，AKIBA Cultures ZONE 1–2F）。"
+        },
+        {
+          time: "12:15 – 13:05",
+          type: "蛋奶素午餐",
+          name: "Royal Host 秋葉原店（ロイヤルホスト）",
+          jpName: "ロイヤルホスト 秋葉原店",
+          phone: "03-5209-2632",
+          address: "東京都千代田区外神田4-5-4 亀松ビル 2F",
+          exitInfo: "中央通沿線，由 Fandom / AKIBA Cultures ZONE 步行約 3 分鐘（08:00–23:00）",
+          payment: "💳 可碌信用卡／IC卡／QR／現金｜約 ¥1,500–2,400",
+          img: "images/food_royalhost_curry.jpg",
+          mapQuery: "ロイヤルホスト 秋葉原店",
+          desc: "✅ 必食常設素食主菜「NIKUVEGE ベジタブルカレー＆雑穀ごはん」（植物肉配 9 種彩菜及藜麥奇亞籽雜穀飯，官方無動物性原料），再加銅板手煎 Pancake 或鮮果芭菲收尾！⚠️ 千祈唔好嗌招牌「焗洋蔥湯（オニオングラタンスープ）」或コンソメ湯，係牛肉湯底！",
+          foods: [
+            {
+              name: "NIKUVEGE 植物肉彩菜雜穀飯咖哩",
+              jpOrder: "NIKUVEGE ベジタブルカレー＆雑穀ごはん（※スープなし／グリーンサラダ追加可）",
+              note: "香料濃郁微辣配素炸野菜，切記唔好加配牛湯底焗洋蔥湯！",
+              img: "images/food_royalhost_curry.jpg"
+            },
+            {
+              name: "Royal Host 傳統銅板手煎鬆餅",
+              jpOrder: "パンケーキ",
+              note: "蛋奶素必試名物，外脆內軟配牛油楓糖漿。",
+              img: "images/food_pancake.jpg"
+            }
+          ],
+          transitNext: {
+            summary: "13:05 返酒店拎篋 ➔ 13:20 秋葉原搭 JR 去日暮里 ➔ 13:40 Skyliner ➔ 14:21/14:23 到成田機場",
+            detail: "13:05 行返 Super Hotel Premier 拎大篋＋飯煲箱 ➔ 13:20 JR 秋葉原站(1・2號月台)搭山手線/京濱東北線（往上野・田端，7分鐘）到「日暮里站」（北改札有升降機及京成專用聯絡閘口）➔ 搭【京成 Skyliner 151號（13:40發 ➔ 14:21 T2 / 14:23 T1）】（若趕到 13:25 Skyliner 49號更早 20 分鐘到！）。",
+            fromJp: "秋葉原",
+            toJp: "成田空港",
+            mapOrigin: "スーパーホテルPremier秋葉原",
+            mapDest: "成田国際空港",
+            backupPlan: "🔄 【出機場雙重後備方案】① 若京成線/Skyliner 停駛：秋葉原搭 JR 山手線（往東京，4分鐘）到「東京站」地下總武月台，轉 JR N'EX 25號(13:03發➔13:58到) 或 N'EX 27號(13:33發➔14:27 T2 / 14:30 T1)。② 若鐵路大延誤或唔想搬 21kg 飯煲箱上落月台：直接喺酒店門口截的士（約5分鐘，¥1,100）去「東京駅 八重洲南口 高速バスターミナル 7・8番のりば」搭免預約直達巴士 TYO-NRT（13:00 或 13:20 發車，¥1,500，司機幫搬行李，約 14:05/14:25 到機場）。"
+          }
+        },
+        {
+          time: "14:25 – 16:50",
+          type: "寄艙＆回程起飛",
+          name: "成田國際機場（16:50 起飛返港）",
+          jpName: "成田国際空港",
+          phone: "0476-34-8000",
+          address: "千葉県成田市古込1-1",
+          exitInfo: "京成「空港第2ビル站」（T2/T3）或「成田空港站」（T1）直結客運大樓",
+          payment: "💳 機場商店全面支援信用卡／IC卡／餘額現金",
+          img: "images/skyliner.jpg",
+          mapQuery: "成田国際空港",
+          desc: "辦理 Check-in 寄艙（主篋 ＋ 打包好嘅 140 箱象印飯煲共 2 件；龜十及橫濱銅鑼燒手提上機防壓扁）。若有免稅品記得過海關時掃描護照。上機前仲肚餓可食 T's たんたん 全素擔擔麵！"
+        }
+      ],
+      backupRestaurants: [
+        {
+          slot: "Day 5 成田機場上機前全素拉麵兜底（T1 禁區內 ／ T2 安檢前）",
+          name: "T's たんたん 成田空港店（第1／第2ターミナル）",
+          phone: "0476-33-2920",
+          address: "T1店：第1ターミナル南ウイング3F 出境後禁區內（0476-33-2920）／ T2店：第2ターミナル本館4F 安檢前（0476-32-0031）",
+          payment: "💳 可碌卡／IC卡／現金｜約 ¥1,100–1,500",
+          orderJp: "金胡麻たんたん麺 ＋ ヴィーガン餃子",
+          note: "完全無肉無魚無蛋奶嘅超濃郁金芝麻擔擔麵，回程上機前完美句號！",
+          img: "images/food_tantanmen.jpg",
+          mapQuery: "T'sたんたん 成田空港"
+        }
+      ]
+    }
+  ]
+};

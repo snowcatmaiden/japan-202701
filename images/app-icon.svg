@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="186" r="68" fill="#e11d48"/>
+  <path d="M96 346 L212 224 L256 266 L300 224 L416 346 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M212 224 L256 184 L300 224 L278 248 L256 232 L234 248 Z" fill="#bae6fd"/>
+  <rect x="86" y="382" width="340" height="62" rx="31" fill="#10b981"/>
+  <text x="256" y="424" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="34" fill="#022c22">2027 東京・橫濱</text>
+</svg>
