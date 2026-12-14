@@ -1,4 +1,4 @@
-const CACHE_NAME = "jp20270108-pwa-v2";
+const CACHE_NAME = "jp20270108-pwa-v3";
 
 const PRECACHE_ASSETS = [
   "./",
@@ -30,6 +30,7 @@ const PRECACHE_ASSETS = [
   "./images/food_vegan_ramen.jpg",
   "./images/hilton_yokohama.jpg",
   "./images/ikebukuro.jpg",
+  "./images/item_binoculars.jpg",
   "./images/item_rice_cooker.jpg",
   "./images/kotobukiya.jpg",
   "./images/k_arena.jpg",

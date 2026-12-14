@@ -59,6 +59,7 @@ window.TRIP_DATA = {
     { id: "c3", cat: "📅 出發前預約＆留貨", text: "預訂 1/11（一・紅日）18:00 新宿三丁目「AIN SOPH. Journey 新宿店」晚市座位", defaultChecked: false },
     { id: "c4", cat: "📅 出發前預約＆留貨", text: "上「新宿 Pit Inn」官網預約 1/11 夜の部門票（拎整理番號，19:00 按號入場揀靚位）", defaultChecked: false },
     { id: "c5", cat: "📅 出發前預約＆留貨", text: "出發前幾日留意官方 X (@hololive_shop) 確認 1/12 東京站 Hololive Shop 需唔需要預約 LivePocket 整理券", defaultChecked: false },
+    { id: "c17", cat: "📅 出發前預約＆留貨", text: "預先 Cap 定 Bic Camera「10% 免稅 ＋ 7% OFF」遊客優惠券條碼圖存手機相簿（Day 1/2 買演唱會望遠鏡用）", defaultChecked: false },
     { id: "c6", cat: "📅 出發前預約＆留貨", text: "填妥 Visit Japan Web 入境＆海關申報 QR Code（截圖存手機相簿防機場無網）", defaultChecked: false },
     { id: "c7", cat: "📅 出發前預約＆留貨", text: "確認 K-Arena 橫濱兩日電子門票 App 已登入並完成席位顯示測試", defaultChecked: false },
     { id: "c8", cat: "🎒 必帶裝備＆衣物", text: "【極重要】自備室內運動波鞋 ＋ 運動衫褲（Hilton Yokohama 5F Gym 完全無得租借！）", defaultChecked: false },
@@ -77,14 +78,15 @@ window.TRIP_DATA = {
       day: 1,
       date: "2027年1月8日（五）",
       shortDate: "1/8 (五)",
-      title: "成田落機 ➔ 池袋 ➔ 豐島園 ReGLOSS 溫泉 ➔ 花むさし Vegan 天婦羅",
+      title: "成田落機 ➔ 池袋 ➔ 豐島園 ReGLOSS 溫泉 ➔ 花むさし Vegan 天婦羅 ➔ Bic Camera 買望遠鏡",
       hotel: "DEL style 池袋東口 by Daiwa Roynet Hotel",
       heroImg: "images/onsen.jpg",
-      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（巴士/庭の湯週邊/西武線備用；花むさし可碌卡）",
+      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（巴士/庭の湯週邊/西武線備用；花むさし及 Bic Camera 均可碌卡）",
       highlights: [
         "13:10 成田落機（行貼紙通道）搭 14:20–14:45 巴士直達池袋",
         "豐島園 庭の湯 × ReGLOSS Collab（買手巾套票＋週邊＋飲品特典）",
-        "19:30 Hotel Metropolitan 2F「花むさし」Vegan 野菜天婦羅會席"
+        "19:30 Hotel Metropolitan 2F「花むさし」Vegan 野菜天婦羅會席",
+        "21:05 返東口順路去 Bic Camera 相機館 1F 試買演唱會望遠鏡（10%+7%優惠）"
       ],
       alert: "🚨 巴士班次生死線：14:20(T2)/14:25(T1) Limousine Bus 務必喺第一站「池袋 Sunshine Bus Terminal」落車（15:30 到東口）！若搭 14:35–14:45 到西口嘅巴士，落車直接將篋寄放西口 Hotel Metropolitan 禮賓部先衝豐島園，慳返 30 分鐘！若出關已過 14:45，即改搭 Skyliner！",
       stops: [
@@ -161,7 +163,7 @@ window.TRIP_DATA = {
           }
         },
         {
-          time: "19:30 – 21:15",
+          time: "19:30 – 20:55",
           type: "已訂素食晚餐",
           name: "日本料理 花むさし（Hotel Metropolitan 2F）",
           jpName: "ホテルメトロポリタン 日本料理 花むさし",
@@ -171,13 +173,42 @@ window.TRIP_DATA = {
           payment: "💳 可碌信用卡／現金｜Vegan 會席 ¥8,000（已含稅及服務費）",
           img: "images/food_tempura.jpg",
           mapQuery: "ホテルメトロポリタン 花むさし 池袋",
-          desc: "✅ 已預訂【ベジタリアン・ヴィーガンコース】！完全唔用鰹魚出汁，安心嘆齊胡麻豆腐、季節野菜田樂、蒸旬菜同主角「脆炸旬野菜天婦羅（配蘿蔔蓉及生薑）」。食飽後散步 10–12 分鐘返東口 DEL style 休息。",
+          desc: "✅ 已預訂【ベジタリアン・ヴィーガンコース】！完全唔用鰹魚出汁，安心嘆齊胡麻豆腐、季節野菜田樂、蒸旬菜同主角「脆炸旬野菜天婦羅（配蘿蔔蓉及生薑）」。食飽後穿過池袋站行返東口順路去 Bic Camera 試買演唱會望遠鏡！",
           foods: [
             {
               name: "全素旬野菜天婦羅會席（已預訂 Vegan Course）",
               jpOrder: "予約済み：ベジタリアン・ヴィーガンコース（野菜天麩羅）",
               note: "全套 6 道菜無肉無魚高湯，包白飯、素麵豉湯及鮮果甜品。",
               img: "images/food_tempura.jpg"
+            }
+          ],
+          transitNext: {
+            summary: "池袋西口 Hotel Metropolitan ➔ 東口 ビックカメラ 池袋カメラ・パソコン館（步行約 8–10 分鐘）",
+            detail: "穿過池袋站東西自由通路去東口，一出站行 1 分鐘即達相機館 1F 望遠鏡部（買完行 2 分鐘就返到 DEL style 酒店）！",
+            fromJp: "池袋",
+            toJp: "池袋",
+            mapOrigin: "ホテルメトロポリタン",
+            mapDest: "ビックカメラ 池袋カメラ・パソコン館"
+          }
+        },
+        {
+          time: "21:05 – 21:55",
+          type: "演唱會裝備（主選）",
+          name: "ビックカメラ 池袋カメラ・パソコン館（1F 双眼鏡專區）",
+          jpName: "ビックカメラ 池袋カメラ・パソコン館",
+          phone: "03-5956-1111",
+          address: "東京都豊島区東池袋1-6-7",
+          exitInfo: "JR／Metro「池袋站」東口 步行 1 分鐘（行返 DEL style 酒店僅 2 分鐘｜10:00–22:00）",
+          payment: "💳 碌卡享 7% 遊客 Coupon 即減 ＋ 10% 新制退稅（Bic Camera 手續費 ¥0）｜必帶新護照正本",
+          img: "images/item_binoculars.jpg",
+          mapQuery: "ビックカメラ 池袋カメラ・パソコン館",
+          desc: "池袋係 Bic Camera 總部大本營！相機館 1 樓一入門口就係望遠鏡專區（隔離 30 秒本店亦開到 22:00），預留 45 分鐘慢慢試手感重量。🎯 K-Arena 揀鏡攻略：① Level 1/3 低層揀 8倍（如 Vixen Atrek II 8×32 / Nikon Prostaff P7 8×30，視野闊唔易震）；② Level 5/7 山頂位強烈建議試「防振双眼鏡」（如 Vixen ATERA II H12×30 / Canon / Kenko 防振款）；③ 戴眼鏡睇 Show 記得旋入眼罩試 Eye Relief (≥15mm)。⚠️ 2026/11 新制退稅「先付後退」：收銀先扣 7% Coupon 並碌含稅價、掃收據 QR 登記退稅卡，買完可即拆盒用，Day 5 成田寄艙前去稅關機嘟護照即退 10%！（🔄 若晚飯食耐咗過咗 21:20 唔夠時間試，即改去 Day 2 下午 13:30 橫濱西口店保底！）",
+          foods: [
+            {
+              name: "演唱會專用望遠鏡（8倍大光圈 ／ 防手震型號）＋ 10%退稅 & 7%優惠",
+              jpOrder: "ライブ用の双眼鏡（8倍〜10倍、または防振双眼鏡）を試したいです。免税と7%割引クーポンは使えますか？",
+              note: "結帳前先出示手機保存嘅 7% 遊客 Coupon 條碼及新護照正本；買完返酒店開箱調好眼距穿定頸帶！",
+              img: "images/item_binoculars.jpg"
             }
           ]
         }
@@ -285,7 +316,7 @@ window.TRIP_DATA = {
           }
         },
         {
-          time: "13:30 – 15:00",
+          time: "13:15 – 13:30（寄存行李）／ 15:00 Check-in",
           type: "住宿酒店",
           name: "Hilton Yokohama（橫濱希爾頓酒店）",
           jpName: "ヒルトン横浜",
@@ -295,7 +326,28 @@ window.TRIP_DATA = {
           payment: "💳 可碌信用卡（入住按金用卡）",
           img: "images/hilton_yokohama.jpg",
           mapQuery: "ヒルトン横浜",
-          desc: "與 K-Arena 同屬 Music Terrace 園區，行去會場僅 1–2 分鐘！早到可先寄存行李再去食早晚餐＋行超市，15:00 拎房雪好宵夜。"
+          desc: "與 K-Arena 同屬 Music Terrace 園區，行去會場僅 1–2 分鐘！早到先寄存晒所有大篋，一身輕裝去買望遠鏡（如 Day 1 未買）、食早晚餐＋行超市，15:00 後拎房雪好宵夜。"
+        },
+        {
+          time: "13:35 – 14:30（若 Day 1 已買可跳過）",
+          type: "演唱會裝備（保底後備）",
+          name: "【後備保底】ビックカメラ 横浜西口店（3F 双眼鏡売場）",
+          jpName: "ビックカメラ 横浜西口店",
+          phone: "045-320-0002",
+          address: "神奈川県横浜市西区南幸2-1-29",
+          exitInfo: "「橫濱站」西口步行 3 分鐘（由 Hilton 放低篋後經 SOGO 天橋步行約 14 分鐘，或新高島搭 1 站 2 分鐘｜10:00–21:00）",
+          payment: "💳 同樣支援 7% 遊客 Coupon ＋ 10% 新制退稅（手續費 ¥0）｜必帶新護照正本",
+          img: "images/item_binoculars.jpg",
+          mapQuery: "ビックカメラ 横浜西口店",
+          desc: "✅ 若 Day 1 晚喺池袋已經買好望遠鏡，呢站直接跳過！若 Day 1 晚飯食耐咗未買，放低大篋後兩手空空過嚟 3F 相機光學部，有足足 1 個鐘試鏡＋退稅。買完仲可以順路喺對面 Yodobashi B2F 食「CHABUTON 全素拉麵＋煎餃」或返 Landmark 食「AFURI 野菜素拉麵」打底再去 OK 超市！",
+          foods: [
+            {
+              name: "演唱會望遠鏡試機 ＋ 10%免稅 & 7%遊客優惠",
+              jpOrder: "ライブ用の双眼鏡（8倍〜10倍、または防振双眼鏡）を試したいです。免税と7%割引クーポンは使えますか？",
+              note: "結帳前出示手機 7% 遊客 Coupon 條碼及新護照正本，買完即拆盒帶入 K-Arena 用！",
+              img: "images/item_binoculars.jpg"
+            }
+          ]
         },
         {
           time: "15:15 – 16:30",
@@ -896,7 +948,7 @@ window.TRIP_DATA = {
           payment: "💳 機場商店全面支援信用卡／IC卡／餘額現金",
           img: "images/skyliner.jpg",
           mapQuery: "成田国際空港",
-          desc: "辦理 Check-in 寄艙（主篋 ＋ 打包好嘅 140 箱象印飯煲共 2 件；龜十及橫濱銅鑼燒手提上機防壓扁）。若有免稅品記得過海關時掃描護照。上機前仲肚餓可食 T's たんたん 全素擔擔麵！"
+          desc: "🚨 【2026/11 新退稅制「先付後退」必做第一步】：去航空公司櫃檯寄艙託運 140 箱電飯煲之前，務必先帶住免稅買嘅【望遠鏡】（及電飯煲如做咗免稅）去出發大堂「税関確認端末（海關確認機）」嘟一嘟新護照確認帶出境，10% 消費稅先會自動退返落信用卡！之後辦理 Check-in 寄艙（主篋＋140 箱飯煲共 2 件；銅鑼燒手提上機）。若 TTP 一次審査已批出，寄完篋可去 T1 中央大樓／T2 3F 出發大堂（08:00–16:00）或出國審查場 TTP 櫃檯交 ¥4,000 収入印紙領取 TTP 卡！"
         }
       ],
       backupRestaurants: [
