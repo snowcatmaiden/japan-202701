@@ -59,6 +59,7 @@ window.TRIP_DATA = {
     { id: "c3", cat: "📅 出發前預約＆留貨", text: "預訂 1/11（一・紅日）18:00 新宿三丁目「AIN SOPH. Journey 新宿店」晚市座位", defaultChecked: false },
     { id: "c4", cat: "📅 出發前預約＆留貨", text: "上「新宿 Pit Inn」官網預約 1/11 夜の部門票（拎整理番號，19:00 按號入場揀靚位）", defaultChecked: false },
     { id: "c5", cat: "📅 出發前預約＆留貨", text: "出發前幾日留意官方 X (@hololive_shop) 確認 1/12 東京站 Hololive Shop 需唔需要預約 LivePocket 整理券", defaultChecked: false },
+    { id: "c18", cat: "📅 出發前預約＆留貨", text: "出發前幾日留意「カラオケの鉄人」官方 X (@animegame_kt)，確認 1/8 池袋東口店買 ReGLOSS 周邊係自由入場定需撳 LivePocket 免費整理券", defaultChecked: false },
     { id: "c17", cat: "📅 出發前預約＆留貨", text: "預先 Cap 定 Bic Camera「10% 免稅 ＋ 7% OFF」遊客優惠券條碼圖存手機相簿（Day 1/2 買演唱會望遠鏡用）", defaultChecked: false },
     { id: "c6", cat: "📅 出發前預約＆留貨", text: "填妥 Visit Japan Web 入境＆海關申報 QR Code（截圖存手機相簿防機場無網）", defaultChecked: false },
     { id: "c7", cat: "📅 出發前預約＆留貨", text: "確認 K-Arena 橫濱兩日電子門票 App 已登入並完成席位顯示測試", defaultChecked: false },
@@ -78,15 +79,15 @@ window.TRIP_DATA = {
       day: 1,
       date: "2027年1月8日（五）",
       shortDate: "1/8 (五)",
-      title: "成田落機 ➔ 池袋 ➔ 豐島園 ReGLOSS 溫泉 ➔ 花むさし Vegan 天婦羅 ➔ Bic Camera 買望遠鏡",
+      title: "成田落機 ➔ 池袋卡拉OK鉄人買 ReGLOSS 周邊 ➔ 豐島園 ReGLOSS 溫泉 ➔ 花むさし ➔ Bic Camera",
       hotel: "DEL style 池袋東口 by Daiwa Roynet Hotel",
       heroImg: "images/onsen.jpg",
-      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（巴士/庭の湯週邊/西武線備用；花むさし及 Bic Camera 均可碌卡）",
+      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（巴士/庭の湯/西武線備用；卡拉OK鉄人、花むさし及 Bic Camera 均可碌卡）",
       highlights: [
         "13:10 成田落機（行貼紙通道）搭 14:20–14:45 巴士直達池袋",
+        "カラオケの鉄人 池袋東口店 唔唱K純買 ReGLOSS 聯乘周邊（10–15分鐘快閃）",
         "豐島園 庭の湯 × ReGLOSS Collab（買手巾套票＋週邊＋飲品特典）",
-        "19:30 Hotel Metropolitan 2F「花むさし」Vegan 野菜天婦羅會席",
-        "21:05 返東口順路去 Bic Camera 相機館 1F 試買演唱會望遠鏡（10%+7%優惠）"
+        "19:30「花むさし」Vegan 天婦羅會席 ➔ 21:05 Bic Camera 相機館 1F 買望遠鏡"
       ],
       alert: "🚨 巴士班次生死線：14:20(T2)/14:25(T1) Limousine Bus 務必喺第一站「池袋 Sunshine Bus Terminal」落車（15:30 到東口）！若搭 14:35–14:45 到西口嘅巴士，落車直接將篋寄放西口 Hotel Metropolitan 禮賓部先衝豐島園，慳返 30 分鐘！若出關已過 14:45，即改搭 Skyliner！",
       stops: [
@@ -113,7 +114,28 @@ window.TRIP_DATA = {
           }
         },
         {
-          time: "15:40（或 21:30）",
+          time: "15:35 – 15:50（或晚飯後 20:55 快閃）",
+          type: "ReGLOSS 周邊（唔唱K）",
+          name: "カラオケの鉄人 コラボミックス池袋東口店（淨買周邊）",
+          jpName: "カラオケの鉄人 コラボミックス池袋東口店",
+          phone: "03-6912-7027",
+          address: "東京都豊島区東池袋1-20-3 ヤマシロ会館ビル",
+          exitInfo: "Sunshine 巴士總站落車行 3 分鐘／DEL style 酒店行 4 分鐘／Bic Camera 相機館行 3 分鐘（10:00–22:00，L.O. 21:45）",
+          payment: "💳 可碌信用卡／IC卡／QR／現金",
+          img: "images/karatetsu.jpg",
+          mapQuery: "カラオケの鉄人 コラボミックス池袋東口店",
+          desc: "《ReGLOSS × カラオケの鉄人》後半期（至 2027/1/29）！官方支援「唔開房唱 K、純買周邊（グッズ購入のみOK）」及「外賣特飲拎特典（テイクアウトOK）」！若搭早班巴士 15:30 到 Sunshine 總站，行返酒店途中剛好經過門口，10–15 分鐘掃完貨再去酒店放篋衝豐島園；若到埗時間較緊，亦可留返 20:55 食完花むさし去 Bic Camera 前順路買（開到 22:00）！🔄 萬一有成員款式缺貨，Day 5 秋葉原店（Royal Host 隔離 1 分鐘）可補買！",
+          foods: [
+            {
+              name: "ReGLOSS × カラ鉄 後半限定周邊（＋可選外賣特飲拎杯墊＆ホロじゃん序號）",
+              jpOrder: "カラオケ利用なしで、ReGLOSSコラボのグッズ購入のみお願いします。",
+              note: "直接向櫃檯出示此句即可免開房買周邊！如順手外賣 Collab Drink 拎特典，記得確認飲品配料無魚膠粉（ゼラチン）。",
+              img: "images/karatetsu.jpg"
+            }
+          ]
+        },
+        {
+          time: "15:55（或 21:55）",
           type: "住宿酒店",
           name: "DEL style 池袋東口 by Daiwa Roynet Hotel",
           jpName: "DEL style 池袋東口 by Daiwa Roynet Hotel",
@@ -889,7 +911,7 @@ window.TRIP_DATA = {
           }
         },
         {
-          time: "11:00 – 12:15",
+          time: "11:00 – 12:05",
           type: "秋葉原 3 店快閃",
           name: "Kotobukiya（壽屋）➔ Fandom Akiba ➔ Rashinban（指南針）",
           jpName: "コトブキヤ秋葉原館 ／ Fandom Akiba ／ らしんばん秋葉原店新館",
@@ -899,10 +921,31 @@ window.TRIP_DATA = {
           payment: "💳 三間均支援信用卡／IC卡／現金（滿 ¥5,500 帶貼紙護照可免稅）",
           img: "images/kotobukiya.jpg",
           mapQuery: "Fandom Akiba 秋葉原",
-          desc: "三間都係 11:00 準時開門（Radio 會館 5F 嘅 Rashinban 則 10:00 開）！每間精準行 20–25 分鐘：① 壽屋（03-5298-6300）睇官方 Hololive 專櫃 ➔ ② Fandom Akiba（03-6262-9050）全棟 VTuber 中古稀有週邊尋寶 ➔ ③ Rashinban 新館（03-5298-2100，AKIBA Cultures ZONE 1–2F）。"
+          desc: "三間都係 11:00 準時開門（Radio 會館 5F 嘅 Rashinban 則 10:00 開）！每間精準行 20 分鐘：① 壽屋（03-5298-6300）睇官方 Hololive 專櫃 ➔ ② Fandom Akiba（03-6262-9050）全棟 VTuber 中古稀有週邊尋寶 ➔ ③ Rashinban 新館（03-5298-2100，AKIBA Cultures ZONE 1–2F）。"
         },
         {
-          time: "12:15 – 13:05",
+          time: "12:05 – 12:18（若 Day 1 池袋已買齊可跳過）",
+          type: "ReGLOSS 補貨後備",
+          name: "【補貨後備】カラオケの鉄人 コラボミックス秋葉原電気街店（7F）",
+          jpName: "カラオケの鉄人 コラボミックス秋葉原電気街店",
+          phone: "03-6285-2309",
+          address: "東京都千代田区外神田4-4-3 秋葉原SILビル 7F",
+          exitInfo: "中央通沿線，就喺 Royal Host 秋葉原店隔離步行 1 分鐘（80米）！（10:00–22:00）",
+          payment: "💳 可碌信用卡／IC卡／QR／現金",
+          img: "images/karatetsu.jpg",
+          mapQuery: "カラオケの鉄人 コラボミックス秋葉原電気街店",
+          desc: "✅ 若 Day 1 喺池袋東口店已經買齊晒 ReGLOSS 周邊，呢站可直接跳過直入隔離 Royal Host 食飯！若 Day 1 有個別熱門款式斷貨，食飯前順路搭𨋢上 7F 望一望執漏（只隔 Royal Host 1 分鐘腳程，零繞路；若兩間都斷，返港後 1/22–2/14 仲有 Animate 事後通販兜底）。",
+          foods: [
+            {
+              name: "ReGLOSS × カラ鉄 周邊補貨（唔唱K純買周邊）",
+              jpOrder: "カラオケ利用なしで、ReGLOSSコラボのグッズ購入のみお願いします。",
+              note: "直接同 7F 櫃檯講唔唱 K 淨買周邊，5–10 分鐘買完落樓即食 Royal Host！",
+              img: "images/karatetsu.jpg"
+            }
+          ]
+        },
+        {
+          time: "12:20 – 13:05",
           type: "蛋奶素午餐",
           name: "Royal Host 秋葉原店（ロイヤルホスト）",
           jpName: "ロイヤルホスト 秋葉原店",
