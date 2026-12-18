@@ -27,9 +27,8 @@
       .replace(/"/g, "&quot;");
   }
 
-  function buildNavUrl(query, address) {
-    const dest = address ? `${query} ${address}` : query;
-    return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}&travelmode=transit`;
+  function buildNavUrl(query) {
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query || "")}`;
   }
 
   function buildMapSearchUrl(query) {
@@ -445,7 +444,7 @@
         <div class="section-header">
           <div>
             <div class="section-title">${esc(tg.headline)}</div>
-            <div class="section-sub">本網站每個行程卡都已經內置晒「Google 一鍵導航」＋「Yahoo!乗換即時班次」雙按鈕</div>
+            <div class="section-sub">本網站每個行程卡都已經內置晒「Google Map 地點」＋「Yahoo!乗換即時班次」雙按鈕</div>
           </div>
         </div>
         <div class="transit-tips-grid">
@@ -537,9 +536,8 @@
                 </div>
                 <div class="stop-desc">${esc(s.desc)}</div>
                 <div class="action-btns">
-                  <a class="btn-nav" href="${esc(navUrl)}" target="_blank" rel="noopener">📍 一鍵導航 (Google Map)</a>
+                  <a class="btn-nav" href="${esc(navUrl)}" target="_blank" rel="noopener">📍 Google Map 地點</a>
                   <a class="btn-call" href="tel:${esc(cleanTel)}">📞 致電 ${esc(s.phone)}</a>
-                  <a class="btn-call" href="${esc(mapUrl)}" target="_blank" rel="noopener">🗺️ 地圖標記</a>
                 </div>
                 ${foodsHtml}
               </div>
@@ -581,7 +579,7 @@
                       <div>📞 電話：<a href="tel:${esc(brTel)}" style="color:var(--brand-dark);font-weight:700;">${esc(br.phone)}</a></div>
                       <div>💡 ${esc(br.note)}</div>
                       <div class="action-btns" style="margin-top:auto;padding-top:6px;">
-                        <a class="btn-nav" style="padding:7px 12px;font-size:0.8rem;" href="${esc(brNav)}" target="_blank" rel="noopener">📍 一鍵導航</a>
+                        <a class="btn-nav" style="padding:7px 12px;font-size:0.8rem;" href="${esc(brNav)}" target="_blank" rel="noopener">📍 Google Map 地點</a>
                         <a class="btn-call" style="padding:6px 10px;font-size:0.78rem;" href="tel:${esc(brTel)}">📞 電話</a>
                       </div>
                     </div>
@@ -652,7 +650,7 @@
               </ul>
               <div>
                 <div class="day-cash-mini" style="margin-bottom:10px;">${esc(d.dailyCashTip)}</div>
-                <button type="button" class="btn-open-day">查看當日詳細行程・餐廳・一鍵導航 ➔</button>
+                <button type="button" class="btn-open-day">查看當日詳細行程・餐廳・Google Map 地點 ➔</button>
               </div>
             </div>
           </div>
@@ -676,7 +674,7 @@
           <div class="section-header">
             <div>
               <div class="section-title">🗓️ 5日4夜 每日行程重點（按入去睇詳細時間表＆後備餐廳）</div>
-              <div class="section-sub">每個景點及餐廳均附電話、現金/碌卡提示、推介注文食物相片及 Google Map 一鍵導航</div>
+              <div class="section-sub">每個景點及餐廳均附電話、現金/碌卡提示、推介注文食物相片及 Google Map 地點</div>
             </div>
           </div>
           <div class="days-overview-grid">${dayCardsHtml}</div>

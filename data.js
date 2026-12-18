@@ -35,8 +35,8 @@ window.TRIP_DATA = {
     headline: "🚆 日本交通唔好淨係靠 Google Maps！「三層互補法」零迷路",
     tips: [
       {
-        title: "1️⃣ 地面行路搵舖頭：用本網【📍 一鍵導航 (Google Maps)】",
-        desc: "出咗地鐵站出口之後，Google Maps 嘅步行 GPS 最準。每個景點同後備餐廳都整好咗【一鍵導航】掣，一撳直開 Google Maps App 帶路。"
+        title: "1️⃣ 睇舖頭資料＆地面帶路：用本網【📍 Google Map 地點】",
+        desc: "每個景點同後備餐廳都整好咗【Google Map 地點】掣，無論喺香港預習睇評價營業時間，定出咗地鐵站後喺 Google Maps 入面撳「路線」步行帶路都一撳即開。"
       },
       {
         title: "2️⃣ 搭火車／地鐵轉車＆睇延誤：配埋【🚆 Yahoo!乗換案内】",

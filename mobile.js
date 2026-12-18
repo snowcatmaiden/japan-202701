@@ -41,9 +41,8 @@
     return { icon: "🌤️", text: "良好" };
   }
 
-  function buildNavUrl(query, address) {
-    const dest = address ? `${query} ${address}` : query;
-    return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}&travelmode=transit`;
+  function buildNavUrl(query) {
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query || "")}`;
   }
 
   function buildTransitRouteUrl(origin, dest) {
@@ -379,7 +378,7 @@
       <div class="m-weather-strip">${weatherCards}</div>
 
       <div class="m-sec-head">
-        <span class="m-sec-title">🗓️ 每日行程重點（一撳即開導航）</span>
+        <span class="m-sec-title">🗓️ 每日行程重點（附 Google Map 地點）</span>
         <span class="m-sec-sub">共 5 日</span>
       </div>
       <div class="m-day-list">${dayCards}</div>
@@ -489,7 +488,7 @@
               </div>
               <div class="m-stop-desc">${esc(s.desc)}</div>
               <div class="m-action-grid">
-                <a class="m-btn-nav" href="${esc(navUrl)}" target="_blank" rel="noopener">📍 一鍵導航</a>
+                <a class="m-btn-nav" href="${esc(navUrl)}" target="_blank" rel="noopener">📍 Google Map 地點</a>
                 <a class="m-btn-tel" href="tel:${esc(cleanTel)}">📞 致電店家</a>
               </div>
               ${foodsHtml}
@@ -529,7 +528,7 @@
                   💡 ${esc(br.note)}
                 </div>
                 <div class="m-action-grid">
-                  <a class="m-btn-nav" style="min-height:42px;font-size:0.82rem;" href="${esc(brNav)}" target="_blank" rel="noopener">📍 一鍵導航</a>
+                  <a class="m-btn-nav" style="min-height:42px;font-size:0.82rem;" href="${esc(brNav)}" target="_blank" rel="noopener">📍 Google Map 地點</a>
                   <a class="m-btn-tel" style="min-height:42px;font-size:0.8rem;" href="tel:${esc(brTel)}">📞 ${esc(br.phone)}</a>
                 </div>
               </div>
@@ -684,7 +683,7 @@
             <div style="font-size:0.94rem;font-weight:900;margin-bottom:3px;">${esc(h.name)}</div>
             <div style="font-size:0.82rem;color:var(--ink-soft);margin-bottom:8px;">📍 ${esc(h.addr)} ｜ 📞 ${esc(h.tel)}</div>
             <div class="m-action-grid">
-              <a class="m-btn-nav" style="min-height:40px;font-size:0.8rem;" href="${esc(buildNavUrl(h.name, h.addr))}" target="_blank" rel="noopener">📍 導航返酒店</a>
+              <a class="m-btn-nav" style="min-height:40px;font-size:0.8rem;" href="${esc(buildNavUrl(h.name))}" target="_blank" rel="noopener">📍 Google Map 地點</a>
               <a class="m-btn-tel" style="min-height:40px;font-size:0.8rem;" href="tel:${esc(h.tel.replace(/[^0-9+]/g, ""))}">📞 致電酒店</a>
             </div>
           </div>

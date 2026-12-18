@@ -1,4 +1,4 @@
-const CACHE_NAME = "jp20270108-pwa-v4";
+const CACHE_NAME = "jp20270108-pwa-v5";
 
 const PRECACHE_ASSETS = [
   "./",
