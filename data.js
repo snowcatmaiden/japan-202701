@@ -254,13 +254,13 @@ window.TRIP_DATA = {
       day: 2,
       date: "2027年1月9日（六・三連休首日）",
       shortDate: "1/9 (六)",
-      title: "明治神宮參拜 ➔ 原宿素食午餐 ➔ 橫濱 Hilton ➔ K-Arena《MUSIC STAGE》DAY 1",
+      title: "明治神宮 ➔ 原宿素食午餐 ➔ 東急電鉄 × Hololive 澀谷/橫濱聯乘 ➔ Hilton ➔ K-Arena DAY 1",
       hotel: "Hilton Yokohama（橫濱希爾頓酒店）",
       heroImg: "images/meiji_jingu.jpg",
-      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（明治神宮香油御守＋Coin Locker＋OK超市現金97折買宵夜）",
+      dailyCashTip: "💴 當日建議隨身現金：約 ¥8,000–10,000（明治神宮香油御守＋Coin Locker＋OK超市現金97折買宵夜；東急 POP UP 可碌卡）",
       highlights: [
-        "09:00 明治神宮清幽參拜（避開三連休午間人潮）",
-        "原宿／表參道高質素食午餐（素豚骨拉麵／有機和食／鬆餅）",
+        "09:00 明治神宮清幽參拜 ➔ 11:00 原宿高質素食午餐",
+        "《東急電鉄 × ホロライブ》A/C 彈性方案（買周邊／集齊 ReGLOSS＋FLOW GLOW 雙海報）",
         "入住 K-Arena 隔離 Hilton Yokohama ＋ 下午先去 OK 超市買定宵夜",
         "17:00 開場／18:30 開演《hololive RECORDS MUSIC STAGE 2027》DAY 1"
       ],
@@ -329,26 +329,68 @@ window.TRIP_DATA = {
             }
           ],
           transitNext: {
-            summary: "明治神宮前／渋谷 ➔ 横浜 ➔ 新高島（副都心線直通東急東橫線 約 33 分鐘）",
-            detail: "拎返大篋，喺「明治神宮前站」或「渋谷站」搭【副都心線 直通 東急東橫線・みなとみらい線（Fライナー特急／急行・往元町・中華街）】：27 分鐘直達「横浜站」，同月台轉下一班「各停」坐 1 個站（2 分鐘）到「新高島站」（4號出口有𨋢，行 5 分鐘到 Hilton）！",
+            summary: "明治神宮前 ➔ 渋谷 MAGNET 5F POP UP ➔ 東急東橫線落橫濱（約 30–35 分鐘車程）",
+            detail: "食完搭副都心線 1 個站（2 分鐘）去「渋谷站」：趁大篋仲鎖喺 Locker，先上 MAGNET by SHIBUYA109 5F 睇東急 × Hololive 實物決定玩 A 定 C 方案，再拎篋搭【東急東橫線 Fライナー特急／急行】直達「横浜站」！",
             fromJp: "明治神宮前",
-            toJp: "新高島",
+            toJp: "横浜",
             mapOrigin: "明治神宮前駅",
-            mapDest: "ヒルトン横浜"
+            mapDest: "MAGNET by SHIBUYA109"
           }
         },
         {
-          time: "13:15 – 13:30（寄存行李）／ 15:00 Check-in",
+          time: "12:20 – 13:20",
+          type: "東急 × Hololive（A/C 彈性）",
+          name: "《東急電鉄 × ホロライブ》澀谷 MAGNET 5F ➔ 橫濱站 B2「HAMA B2」",
+          jpName: "MAGNET by SHIBUYA109 5F POP UP SHOP",
+          phone: "03-3477-5111",
+          address: "東京都渋谷区神南1-23-10 MAGNET by SHIBUYA109 5F（及 横浜駅 B2 南北連絡通路 HAMA B2）",
+          exitInfo: "渋谷站 A12／ハチ公口直結 MAGNET 5F（10:00–21:00）｜橫濱站 B2「HAMA B2」（10:00–18:00，換海報至 19:00）",
+          payment: "💳 POP UP 支援信用卡／IC卡／現金｜參加券 ¥1,650/款・東急一日券 ¥1,430/款",
+          img: "images/tokyu_toyoko.jpg",
+          mapQuery: "MAGNET by SHIBUYA109",
+          desc: "🎯 現場睇實物＆精神即時揀 A 或 C（K-Arena 會場 1/9–10 亦有特設攤位賣周邊，但唔派海報）：\n• 【揀 A：純買周邊輕鬆版】買立牌／NFC唱片匙扣／紀念東急一日券（原封收藏唔搣開，搭車拍 Suica 更平！），拎篋一程特急直飛橫濱 Hilton 抖足精神！\n• 【揀 C：ReGLOSS ＋ FLOW GLOW 雙海報集印版】一次買齊「ReGLOSS 参加券」＋「FLOW GLOW 参加券」（共 ¥3,300，⚠️ 實體券正本換海報必用切勿丟掉！）。官方支援【1 個帳號同時開通唔同組別序號】！開通晒兩條線後，拎篋入東橫線順手嘟【① 渋谷 B4 ヒカリエ改札内】➔ 搭特急一程直達橫濱站，經 B2 通路順手嘟埋【⑤ 横浜 B2 HAMA B2】（零拖篋先袋穩 2/5 站）再去 Hilton 放篋！",
+          foods: [
+            {
+              name: "ReGLOSS ＋ FLOW GLOW ボイスラリー参加券（各1張）",
+              jpOrder: "デジタルボイスラリー参加券の「ReGLOSS」と「FLOW GLOW」を1枚ずつください。",
+              note: "將兩張序號入晒同一個帳號即可一轉集齊兩組！每到一塊 NFC 立牌記得即場確認手機兩條路線都已吸印。",
+              img: "images/tokyu_toyoko.jpg"
+            }
+          ]
+        },
+        {
+          time: "13:25 – 13:40（寄存行李）／ 15:00 Check-in",
           type: "住宿酒店",
           name: "Hilton Yokohama（橫濱希爾頓酒店）",
           jpName: "ヒルトン横浜",
           phone: "045-641-8000",
           address: "神奈川県横浜市西区みなとみらい6-2-13",
           exitInfo: "みなとみらい線「新高島站」4號出口步行 5 分鐘／JR「橫濱站」東口經 SOGO 2F 天橋步行 11 分鐘",
-          payment: "💳 可碌信用卡（入住按金用卡）",
+          payment: "💳 已確認扣款（包兩朝早餐）",
           img: "images/hilton_yokohama.jpg",
           mapQuery: "ヒルトン横浜",
-          desc: "與 K-Arena 同屬 Music Terrace 園區，行去會場僅 1–2 分鐘！早到先寄存晒所有大篋，一身輕裝去買望遠鏡（如 Day 1 未買）、食早晚餐＋行超市，15:00 後拎房雪好宵夜。"
+          desc: "與 K-Arena 同屬 Music Terrace 園區，行去會場僅 1–2 分鐘！早到先寄存晒所有大篋，一身輕裝去補跑東急集印（若揀 C 方案）、買望遠鏡（若 Day 1 未買）＋行超市，15:00 後拎房雪好宵夜。"
+        },
+        {
+          time: "13:40 – 14:50（若揀 C 方案；亦可留 Day 3 下午補跑）",
+          type: "東急 5 站集印攻略（C 方案）",
+          name: "【C 方案零拖篋補完】東急線中間 3 站 NFC 集印 ＋ HAMA B2 換雙 B3 海報",
+          jpName: "横浜駅 B2 南北連絡通路 HAMA B2",
+          phone: "045-620-0109",
+          address: "神奈川県横浜市西区高島2-16 横浜駅 B2 南北連絡通路 HAMA B2",
+          exitInfo: "全程拍手機 Suica 來回約 65 分鐘（車資僅約 ¥950，比 ¥1,430 一日券更平！）",
+          payment: "🐧 直接拍 Suica / PASMO 最快｜換海報需出示：手機雙 Complete 畫面 ＋ 兩張實體參加券正本",
+          img: "images/tokyu_toyoko.jpg",
+          mapQuery: "横浜駅 みなとみらい線 改札",
+          desc: "📍 全 5 個 NFC 立牌精確位置速查：\n①【渋谷駅】東橫線・田園都市線「ヒカリエ改札内」B4 通路（閘內｜頭班～尾班車）\n②【武蔵小杉駅】出閘直結「武蔵小杉東急スクエア 4F」Wired Cafe 前（10:00–22:00）\n③【日吉駅】出閘直結「東急百貨店 日吉店 南館 3F」Lava Rock Grill Terme 𨋢口旁（10:00–21:00）\n④【新横浜駅】由日吉搭東急新橫濱線 6 分鐘，「北改札内」（閘內免出閘！頭班～尾班車）\n⑤【横浜駅】東橫線・みなとみらい線 B2 南北連絡通路「HAMA B2」（POP UP 10:00–18:00｜換海報至 19:00）\n💡 換齊 ReGLOSS ＋ FLOW GLOW 兩張 B3 海報（36.4×51.5cm）後即拎返 Hilton 房平放（Day 4 剛好可原張平放貼住黑貓 14 號大紙箱 39×59cm 箱底帶返香港）！",
+          foods: [
+            {
+              name: "換領 ReGLOSS ＋ FLOW GLOW 完走特典 B3 車廂海報",
+              jpOrder: "スタンプが全部集まりました。特典ポスターの引き換えをお願いします。（2ルート分です）",
+              note: "務必喺 19:00 前去橫濱站 B2「HAMA B2」（或澀谷 MAGNET 5F 21:00前）出示手機完成畫面＋兩張實體參加券換領！",
+              img: "images/tokyu_toyoko.jpg"
+            }
+          ]
         },
         {
           time: "13:35 – 14:30（若 Day 1 已買可跳過）",
@@ -553,7 +595,7 @@ window.TRIP_DATA = {
           ],
           transitNext: {
             summary: "元町・中華街 ➔ 新高島（みなとみらい線 直達 6 分鐘）",
-            detail: "於「元町・中華街站」（5號元町口最近香炉庵！）搭【みなとみらい線 各停・渋谷／池袋方面】坐 4 個站（6 分鐘）返「新高島站」回 Hilton 抖陣、補充宵夜。",
+            detail: "於「元町・中華街站」（5號元町口最近香炉庵！）搭【みなとみらい線 各停・渋谷／池袋方面】坐 4 個站（6 分鐘）返「新高島站」回 Hilton 抖陣。（💡 若你揀咗東急 × Hololive 方案 C 而 Day 2 未跑中間 3 站，可喺 15:00–16:15 直接坐多 1 個站去橫濱轉東橫線輕裝補埋日吉/新横浜/武蔵小杉，19:00 前喺橫濱 B2 HAMA B2 換埋雙海報返酒店！）",
             fromJp: "元町・中華街",
             toJp: "新高島",
             mapOrigin: "元町・中華街駅",

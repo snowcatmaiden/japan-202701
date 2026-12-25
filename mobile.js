@@ -568,6 +568,11 @@
   function buildJpCardHTML() {
     const specialCards = [
       {
+        tag: "Day 2 / Day 3｜東急 × Hololive 買 ReGLOSS & FLOW GLOW 參加券",
+        jp: "デジタルボイスラリー参加券の「ReGLOSS」と「FLOW GLOW」を1枚ずつください。",
+        sub: "請畀「ReGLOSS」同「FLOW GLOW」嘅語音集印參加券各 1 張（¥1,650 × 2；換 B3 海報時記得帶返兩張實體券正本！）。"
+      },
+      {
         tag: "Day 1 / Day 5｜カラオケの鉄人 唔唱K淨買 ReGLOSS 周邊",
         jp: "カラオケ利用なしで、ReGLOSSコラボのグッズ購入のみお願いします。",
         sub: "我唔唱 K，只想買 ReGLOSS 聯乘周邊，唔該晒！（如想外賣特飲可加：コラボドリンクのテイクアウトもお願いします）"
@@ -914,6 +919,11 @@
       });
 
       const specialPhrases = [
+        {
+          tag: "東急 × Hololive 買 ReGLOSS & FLOW GLOW 參加券",
+          jp: "デジタルボイスラリー参加券の「ReGLOSS」と「FLOW GLOW」を1枚ずつください。",
+          note: "1 個帳號可同時開通 ReGLOSS 同 FLOW GLOW 兩組序號！儲齊 5 站去橫濱站 B2 HAMA B2（19:00前）或澀谷 MAGNET 5F 換雙海報時，必須出示手機畫面＋兩張實體參加券正本！"
+        },
         {
           tag: "カラオケの鉄人 唔唱K淨買 ReGLOSS 周邊",
           jp: "カラオケ利用なしで、ReGLOSSコラボのグッズ購入のみお願いします。",
